@@ -5,6 +5,9 @@
       "source": "openai-base"
     },
     {
+      "rule": "DOMAIN,antigravity-unleash.goog,Overseas"
+    },
+    {
       "policy": "Overseas",
       "source": "youtube"
     },
