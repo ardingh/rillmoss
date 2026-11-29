@@ -1,9 +1,9 @@
 {
   "adblock": {
-    "added_rule_count": 99772,
-    "base_rules_version": "ae2c39f57cbe91a437a2ed6c42137804c828cf4532cd4267a33208bb76e3e3df",
+    "added_rule_count": 97712,
+    "base_rules_version": "702c7bdc5724adf517137fb7ed269655aad938deee60a80e403a45475fc85720",
     "bundle_applied": true,
-    "rules_version": "558840475269daa7bedcb65cf3a918e533fa85cf68695ad87a253d58b1471ec5",
+    "rules_version": "0b4e62b13440e0d7841934100d257c495ec0c121e4e7e905b6230bb4840ab9bf",
     "status": "passed"
   },
   "base_bundle_applied": true,
@@ -18,11 +18,11 @@
       ]
     }
   },
-  "candidate_rules_version": "ae2c39f57cbe91a437a2ed6c42137804c828cf4532cd4267a33208bb76e3e3df",
-  "checked_at": "2026-11-28T07:41:16+00:00",
-  "current_rules_version": "ae2c39f57cbe91a437a2ed6c42137804c828cf4532cd4267a33208bb76e3e3df",
+  "candidate_rules_version": "702c7bdc5724adf517137fb7ed269655aad938deee60a80e403a45475fc85720",
+  "checked_at": "2026-11-29T07:14:03+00:00",
+  "current_rules_version": "702c7bdc5724adf517137fb7ed269655aad938deee60a80e403a45475fc85720",
   "publication_enabled": true,
   "rules_changed": false,
-  "run_url": "https://github.com/ardingh/rillmoss/actions/runs/46121769015",
+  "run_url": "https://github.com/ardingh/rillmoss/actions/runs/46236563407",
   "status": "passed"
 }
