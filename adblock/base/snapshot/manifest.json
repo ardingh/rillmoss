@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T14:35:10+00:00",
+  "checked_at": "2026-11-30T08:05:25+00:00",
   "files": {
     "policy/counts.json": "3c1d1fce423574080a18e6a236c58aa0a4b55fd1a57019a188ec9992e14f103d",
     "policy/personal.json": "83fb5df81fcaaa2a62388f3e21e80a5a6f9b284e195f4240ca3e89c418f1a034",
@@ -15,7 +15,7 @@
     "snapshot/raw/base.txt": "2b9a7e621301fcf4cf5ff572a6d00fda52186495c138577c6035c3b912279a86",
     "snapshot/raw/bilibili.txt": "9b22a7bdf97792346bf480771841b6cd1097ec7ad034b34528c14f3798107854",
     "snapshot/raw/china.txt": "d1db36ac45b3615ee989cc2294e49559cf7d2c7e9826b00d716bc2cb436c09e1",
-    "snapshot/raw/claude-ips.txt": "cb07df8c966732fdbc62e2cf79859b9081aee92f10d76a543ab04db72c9a5cb3",
+    "snapshot/raw/claude-ips.txt": "176579c29705f3b5e0bf531bcc05ba0853454aa15d53f1cc4bd3ac89d3c2b9c1",
     "snapshot/raw/claude-page.txt": "f1e776c7765e2c3532e223443b9d3fe9447755effd411da1bb39f03cbc685beb",
     "snapshot/raw/disney.txt": "65ededc7b608e440f3d918f6e95b19ca52460c8fe368dbd9e840b4bc8669f753",
     "snapshot/raw/douban.txt": "49b368896f4e38f4a31ac911b8e13fee923575884afe0d27a3cb1a0735551742",
@@ -47,7 +47,7 @@
   },
   "rules_version": "c78c7c4288457605d2e4c55fb5423ea0352c2abcae8ed3b40d7751ff6479db97",
   "schema": 1,
-  "snapshot_id": "fc4b4f37d11b2728c2b4e8e7160d12514e20611e99f614b9cef7a735053d5938",
+  "snapshot_id": "2343c61fa352f64ed483b0a177196b16a007f1a005cd828e8f51400bd8a59060",
   "source_counts": {
     "amazon": 205,
     "apple": 1880,
@@ -130,9 +130,9 @@
         "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/China/China.list"
       },
       "claude-ips": {
-        "bytes": 554546,
+        "bytes": 554698,
         "commit": null,
-        "sha256": "cb07df8c966732fdbc62e2cf79859b9081aee92f10d76a543ab04db72c9a5cb3",
+        "sha256": "176579c29705f3b5e0bf531bcc05ba0853454aa15d53f1cc4bd3ac89d3c2b9c1",
         "url": "https://platform.claude.com/docs/en/api/ip-addresses"
       },
       "claude-page": {
