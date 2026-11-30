@@ -8,6 +8,9 @@
       "rule": "DOMAIN,antigravity-unleash.goog,Overseas"
     },
     {
+      "rule": "DOMAIN-SUFFIX,goog,Overseas"
+    },
+    {
       "policy": "Overseas",
       "source": "youtube"
     },

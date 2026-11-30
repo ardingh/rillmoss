@@ -458,6 +458,17 @@ class PolicyTests(unittest.TestCase):
             with self.subTest(rule=bad_rule), self.assertRaisesRegex(Invalid, "no-resolve"):
                 build.constraints([*self.entries, (bad_rule, "DIRECT", "test")], self.personal, self.parsed)
 
+    def test_goog_brand_tld_and_antigravity_route_overseas_before_geoip(self):
+        self.assertEqual(build.route(self.entries, host="antigravity-unleash.goog"),
+                         ("Overseas", "base-inline", "antigravity-unleash.goog"))
+        for host in ("api.antigravity-unleash.goog", "cloud.goog", "blog.goog"):
+            with self.subTest(host=host):
+                self.assertEqual(build.route(self.entries, host=host),
+                                 ("Overseas", "base-inline", "goog"))
+        for host in ("goog.cn", "notgoog.cn"):
+            with self.subTest(host=host):
+                self.assertEqual(build.route(self.entries, host=host)[0], "DIRECT")
+
 
 class BundleTests(unittest.TestCase):
     def setUp(self):

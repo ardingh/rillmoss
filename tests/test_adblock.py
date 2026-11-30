@@ -129,6 +129,22 @@ class AdvertisingTests(unittest.TestCase):
         self.assertEqual(build.route(entries, address="160.79.104.8")[0], "Claude")
         self.assertEqual(build.route(entries, address="2607:6bc0::8")[0], "Claude")
 
+    def test_goog_brand_tld_and_antigravity_survive_ad_variant(self):
+        extra = DATA + b"DOMAIN-SUFFIX,antigravity-unleash.goog\nDOMAIN-SUFFIX,ads.rillmoss-ad-test.goog\n"
+        changed_policy = dict(policy(), reviewed_count=len(extra.splitlines()))
+        conf, report = adblock.derive(self.root / "adblock/base", extra, changed_policy,
+                                      (self.root / "adblock/raw/anti-ad-license.txt").read_bytes())
+        entries = [(parse.rule(",".join(line.split(",")[:2] + line.split(",")[3:])), line.split(",")[2], "fixture")
+                   for line in parse.sections(conf)["Rule"] if line.split(",")[0] not in {"GEOIP", "FINAL"}]
+        routes = guard.DomainRoutes(entries)
+        self.assertEqual(routes.match("antigravity-unleash.goog")[1], "Overseas")
+        self.assertEqual(routes.match("api.antigravity-unleash.goog")[1], "Overseas")
+        self.assertEqual(routes.match("cloud.goog")[1], "Overseas")
+        self.assertEqual(routes.match("ads.rillmoss-ad-test.goog")[1], "REJECT")
+        self.assertTrue(any(row["rule"] == "DOMAIN-SUFFIX,antigravity-unleash.goog,REJECT"
+                            and row["reason"] == "existing routing target"
+                            for row in report["excluded"]))
+
     def test_unsafe_formats_count_anomalies_and_policy_changes_are_rejected(self):
         for text in (b"DOMAIN-KEYWORD,openx", b"DOMAIN-SUFFIX,com", b"DOMAIN-SUFFIX,*.example.net",
                      b"IP-CIDR,1.2.3.0/24", b"DOMAIN-SUFFIX,example.net,REJECT", b"<html>503</html>"):

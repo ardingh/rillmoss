@@ -75,3 +75,7 @@ close-if-proxy-chain-missing = true
 2026-11-27 后续更新（不动 Claude、OpenAI/Codex 任何规则与优先级）：
 1. Muse 补齐 Instagram CDN 与短链（方案 A）：按用户批准将 `cdninstagram.com`、`igcdn.com`、`instagr.am` 及其子域加入 `muse_rules`（共 15 个后缀），消除 Instagram 主站与媒体 CDN 跨出口割裂风险；WhatsApp 及其他未列出的域名仍按原规则。
 2. 零风险 `[General]` 清理：从 `sections.General` 移除空值 `direct-dns-server =` 以及已被 `224.0.0.0/4` 包含的重复项 `239.255.255.250/32`。
+
+2026-11-29：补齐 Antigravity 精确路由与 Google `.goog` 品牌顶级域兜底（不动 Claude、OpenAI/Codex 与 Muse 任何规则及优先级）：
+1. 在 `policy/sources.json` 的 `base_order` 前置 `DOMAIN,antigravity-unleash.goog,Overseas`，并紧随其后补入 `DOMAIN-SUFFIX,goog,Overseas`（与既有 `DOMAIN-SUFFIX,google,Overseas`、`DOMAIN-SUFFIX,youtube,Overseas` 一致，覆盖 Google 专属 `.goog` 品牌顶级域，避免未列出的 `*.goog` 域名穿透至末尾 `GEOIP,CN` 触发本地 DNS 解析）。
+2. 保留精确规则在前以固定去广告版 `existing routing target` 保护，双版本同步离线重建并补充回归测试。

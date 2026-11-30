@@ -1,8 +1,8 @@
 {
   "added_rule_count": 97712,
-  "base_conf_sha256": "00550f7c479f03fb67e9a5440b4ee1d26e447e80d7d5563a6f0bc5994e998208",
-  "base_rules_version": "702c7bdc5724adf517137fb7ed269655aad938deee60a80e403a45475fc85720",
-  "checked_existing_hosts": 80849,
+  "base_conf_sha256": "a1e93e06139dda6ec0f5856e18541177e5bb564f1ffbf1f8de0a9172bcae4f08",
+  "base_rules_version": "c78c7c4288457605d2e4c55fb5423ea0352c2abcae8ed3b40d7751ff6479db97",
+  "checked_existing_hosts": 80851,
   "checks": [
     {
       "actual": "Overseas",
@@ -16343,12 +16343,12 @@
     "DIRECT": 6218,
     "Muse": 15,
     "OpenAI": 25,
-    "Overseas": 36302,
+    "Overseas": 36303,
     "REJECT": 97713,
     "V3 Static Residential": 1
   },
-  "rule_count": 140299,
-  "rules_version": "0b4e62b13440e0d7841934100d257c495ec0c121e4e7e905b6230bb4840ab9bf",
+  "rule_count": 140300,
+  "rules_version": "10e7cda1993596cb8ecc1eb30df4e4eef2425f1e5e2d07d6cda3c3f7a422b813",
   "schema": 1,
   "source_rule_count": 100540
 }

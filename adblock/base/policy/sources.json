@@ -252,6 +252,9 @@
       "rule": "DOMAIN,antigravity-unleash.goog,Overseas"
     },
     {
+      "rule": "DOMAIN-SUFFIX,goog,Overseas"
+    },
+    {
       "source": "youtube",
       "policy": "Overseas"
     },

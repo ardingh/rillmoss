@@ -1,7 +1,7 @@
 {
-  "base_rules_version": "702c7bdc5724adf517137fb7ed269655aad938deee60a80e403a45475fc85720",
-  "rules_built_at": "2026-11-29T07:13:30+00:00",
-  "rules_version": "0b4e62b13440e0d7841934100d257c495ec0c121e4e7e905b6230bb4840ab9bf",
+  "base_rules_version": "c78c7c4288457605d2e4c55fb5423ea0352c2abcae8ed3b40d7751ff6479db97",
+  "rules_built_at": "2026-11-29T14:35:25+00:00",
+  "rules_version": "10e7cda1993596cb8ecc1eb30df4e4eef2425f1e5e2d07d6cda3c3f7a422b813",
   "schema": 1,
-  "snapshot_id": "e3c53425343d5fd7346b0479b0c9f9dd00e5c36c618ce021de6a95acc96ac00f"
+  "snapshot_id": "b6ad069860df55e81981580ceaa80b62f4b0988176031ff8e34b4c06eec9a72b"
 }
