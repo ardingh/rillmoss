@@ -1,22 +1,22 @@
 {
-  "checked_at": "2026-11-30T08:06:03+00:00",
+  "checked_at": "2026-12-01T15:59:12+00:00",
   "files": {
-    "adblock/base/policy/counts.json": "3c1d1fce423574080a18e6a236c58aa0a4b55fd1a57019a188ec9992e14f103d",
+    "adblock/base/policy/counts.json": "1cdc7b0ecf3145f26d187996de035a42db16739a0cc6fbfdbc3f2e0d4ca5cb51",
     "adblock/base/policy/personal.json": "83fb5df81fcaaa2a62388f3e21e80a5a6f9b284e195f4240ca3e89c418f1a034",
     "adblock/base/policy/sources.json": "fb0a44b661328a230c242111c9e82fc2956d21d9b4f6a1f6e79f5150d24a32ea",
-    "adblock/base/reports/build.json": "18f0f627b4b8e59c4b67be38e8a1cdf9f5bb53d6055ff8550c54c5eccaf27da3",
+    "adblock/base/reports/build.json": "15dbf37eb0e473c73dd9fd28a96aa7bd0f9f0115d8f4bcde1ee98c40b8572edb",
     "adblock/base/rillmoss.conf": "a1e93e06139dda6ec0f5856e18541177e5bb564f1ffbf1f8de0a9172bcae4f08",
     "adblock/base/snapshot/inputs/counts.json": "3c1d1fce423574080a18e6a236c58aa0a4b55fd1a57019a188ec9992e14f103d",
     "adblock/base/snapshot/inputs/personal.json": "83fb5df81fcaaa2a62388f3e21e80a5a6f9b284e195f4240ca3e89c418f1a034",
     "adblock/base/snapshot/inputs/sources.json": "63923893929615ebdef31d1003d045b2bc86bec0f1a23c58e814dd619eb69c73",
-    "adblock/base/snapshot/manifest.json": "fce3cf79eb8747330d5460a29cba87af0d3715668534bccf0b63bf002717f7ea",
+    "adblock/base/snapshot/manifest.json": "2213a3e5a58264e4c00bc30d8f1666d07107c968c720666648b28f7a39528b57",
     "adblock/base/snapshot/raw/amazon.txt": "83e604479e651e17734e965425969d475732463e3d3c942f22afa159532f27d4",
     "adblock/base/snapshot/raw/apple.txt": "966cb314803464ea516243104ed97aaa695d44da71f46b4c72bf8a14e7c67931",
     "adblock/base/snapshot/raw/baidu.txt": "ac49361bba37ccd12f46dff78885ef07218d9dc9deb254d71d1c0431a7eb921a",
-    "adblock/base/snapshot/raw/base.txt": "2b9a7e621301fcf4cf5ff572a6d00fda52186495c138577c6035c3b912279a86",
+    "adblock/base/snapshot/raw/base.txt": "72883ca12e7b68a291e08ff5aa45146252a2f87398bc2171571d71ae34125f5e",
     "adblock/base/snapshot/raw/bilibili.txt": "9b22a7bdf97792346bf480771841b6cd1097ec7ad034b34528c14f3798107854",
     "adblock/base/snapshot/raw/china.txt": "d1db36ac45b3615ee989cc2294e49559cf7d2c7e9826b00d716bc2cb436c09e1",
-    "adblock/base/snapshot/raw/claude-ips.txt": "176579c29705f3b5e0bf531bcc05ba0853454aa15d53f1cc4bd3ac89d3c2b9c1",
+    "adblock/base/snapshot/raw/claude-ips.txt": "7fb946efeaed049cdae257866c7f5c906430094cd0aa31e3dcbbbbbf72d365ef",
     "adblock/base/snapshot/raw/claude-page.txt": "f1e776c7765e2c3532e223443b9d3fe9447755effd411da1bb39f03cbc685beb",
     "adblock/base/snapshot/raw/disney.txt": "65ededc7b608e440f3d918f6e95b19ca52460c8fe368dbd9e840b4bc8669f753",
     "adblock/base/snapshot/raw/douban.txt": "49b368896f4e38f4a31ac911b8e13fee923575884afe0d27a3cb1a0735551742",
@@ -45,7 +45,7 @@
     "adblock/base/snapshot/raw/xiaohongshu.txt": "9fb20e80dc0962cfdf410ffbd72d6bf2a6a0ac0d930951880f98164ff229e8ff",
     "adblock/base/snapshot/raw/youtube.txt": "f764cd91a779982225b3553ece8033c86a6545f4990f5fefd356805de962aee9",
     "adblock/base/snapshot/raw/zhihu.txt": "450c53b3762b1aa2f63631f8d07c7237338c8c691aeb475ed07583cfea9d5e33",
-    "adblock/base/version.json": "2c31f7ff61ee0e9d30437f7f53183c674c676b66f7e4e29e9585bc1784478607",
+    "adblock/base/version.json": "a8ba1dd3734d98dc7b5c419cd77d17d43e43c77c445ca5e2dd6d48f1b9830eb5",
     "adblock/inputs/policy.json": "b79bf4e29ba3462a24e8fe4495890098a62c9951299f6d9d6c8474cabcd88680",
     "adblock/raw/anti-ad-license.txt": "e38459549a64f11ecf1477053768ef89eb2939a9aa5573f51a31461086357a34",
     "adblock/raw/anti-ad.txt": "033eb52d1a1698453b933cab2cacb3f519417b6325ea03f023e0c69b6e0836e8",
@@ -54,7 +54,7 @@
     "rillmoss-ad.conf": "6f0823dff2302faeb6a875507b642f9956b9d997e41fc3860f531ae989e19e07"
   },
   "schema": 1,
-  "snapshot_id": "989639e58a9750ae5f14bf1d689de5cc17c659eaf6191f12b6cdd44fef9f61d3",
+  "snapshot_id": "8c6ab69764478d110809b720372c53ef62f122af21314dca9de2a87d81b96a77",
   "upstream": {
     "pins": {
       "privacy-protection-tools/anti-ad": "a54c943e6515786f8e1ed432381d6ff2cf7fc1c6"
