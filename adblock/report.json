@@ -1,5 +1,5 @@
 {
-  "added_rule_count": 97712,
+  "added_rule_count": 97736,
   "base_conf_sha256": "a1e93e06139dda6ec0f5856e18541177e5bb564f1ffbf1f8de0a9172bcae4f08",
   "base_rules_version": "c78c7c4288457605d2e4c55fb5423ea0352c2abcae8ed3b40d7751ff6479db97",
   "checked_existing_hosts": 80851,
@@ -5702,11 +5702,6 @@
     {
       "matched": "DOMAIN-SUFFIX,byteimg.com,DIRECT",
       "reason": "existing direct domain scope",
-      "rule": "DOMAIN-SUFFIX,p3-tt.byteimg.com,REJECT"
-    },
-    {
-      "matched": "DOMAIN-SUFFIX,byteimg.com,DIRECT",
-      "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,p3-ad-sign.byteimg.com,REJECT"
     },
     {
@@ -6203,6 +6198,12 @@
       "reason": "existing routing target",
       "rule": "DOMAIN-SUFFIX,crashlytics.com,REJECT",
       "target": "crashlytics.com"
+    },
+    {
+      "matched": "DOMAIN-KEYWORD,sift,Claude",
+      "origin": "claude-page",
+      "reason": "existing protected domain scope",
+      "rule": "DOMAIN-SUFFIX,crepysifters.click,REJECT"
     },
     {
       "reason": "existing routing target",
@@ -13518,11 +13519,6 @@
     {
       "matched": "DOMAIN-SUFFIX,suning.com,DIRECT",
       "reason": "existing direct domain scope",
-      "rule": "DOMAIN-SUFFIX,sums.suning.com,REJECT"
-    },
-    {
-      "matched": "DOMAIN-SUFFIX,suning.com,DIRECT",
-      "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,tad.suning.com,REJECT"
     },
     {
@@ -14594,11 +14590,6 @@
       "matched": "DOMAIN-SUFFIX,volces.com,DIRECT",
       "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,mssdk.volces.com,REJECT"
-    },
-    {
-      "matched": "DOMAIN-SUFFIX,volces.com,DIRECT",
-      "reason": "existing direct domain scope",
-      "rule": "DOMAIN-SUFFIX,qqqwww2222222.tos-cn-shanghai.volces.com,REJECT"
     },
     {
       "matched": "DOMAIN-SUFFIX,volces.com,DIRECT",
@@ -16336,7 +16327,7 @@
       "rule": "DOMAIN-SUFFIX,mf02.zybang.com,REJECT"
     }
   ],
-  "excluded_rule_count": 2828,
+  "excluded_rule_count": 2826,
   "insertion_after_base_rules": 150,
   "policy_counts": {
     "Claude": 23,
@@ -16344,11 +16335,11 @@
     "Muse": 15,
     "OpenAI": 25,
     "Overseas": 36303,
-    "REJECT": 97713,
+    "REJECT": 97737,
     "V3 Static Residential": 1
   },
-  "rule_count": 140300,
-  "rules_version": "10e7cda1993596cb8ecc1eb30df4e4eef2425f1e5e2d07d6cda3c3f7a422b813",
+  "rule_count": 140324,
+  "rules_version": "846c371ee12938dff972cefe1fdbb3643310df4c728da68f10c86de0b3a791a2",
   "schema": 1,
-  "source_rule_count": 100540
+  "source_rule_count": 100562
 }
