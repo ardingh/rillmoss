@@ -1,5 +1,5 @@
 {
-  "added_rule_count": 97736,
+  "added_rule_count": 98370,
   "base_conf_sha256": "a1e93e06139dda6ec0f5856e18541177e5bb564f1ffbf1f8de0a9172bcae4f08",
   "base_rules_version": "c78c7c4288457605d2e4c55fb5423ea0352c2abcae8ed3b40d7751ff6479db97",
   "checked_existing_hosts": 80851,
@@ -3614,11 +3614,6 @@
     {
       "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
       "reason": "existing direct domain scope",
-      "rule": "DOMAIN-SUFFIX,mobantong.oss-cn-hangzhou.aliyuncs.com,REJECT"
-    },
-    {
-      "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
-      "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,nlmrjnew.oss-cn-shanghai.aliyuncs.com,REJECT"
     },
     {
@@ -3675,6 +3670,11 @@
       "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
       "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,boitim.oss-eu-west-2.aliyuncs.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
+      "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,chromesex64.oss-cn-hongkong.aliyuncs.com,REJECT"
     },
     {
       "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
@@ -3749,12 +3749,12 @@
     {
       "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
       "reason": "existing direct domain scope",
-      "rule": "DOMAIN-SUFFIX,weco2.oss-me-east-1.aliyuncs.com,REJECT"
+      "rule": "DOMAIN-SUFFIX,v2rabhrpc.oss-ap-southeast-1.aliyuncs.com,REJECT"
     },
     {
       "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
       "reason": "existing direct domain scope",
-      "rule": "DOMAIN-SUFFIX,windo.oss-cn-hongkong.aliyuncs.com,REJECT"
+      "rule": "DOMAIN-SUFFIX,weco2.oss-me-east-1.aliyuncs.com,REJECT"
     },
     {
       "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
@@ -7700,6 +7700,11 @@
       "rule": "DOMAIN-SUFFIX,ipengtai.huanqiu.com,REJECT"
     },
     {
+      "matched": "DOMAIN-SUFFIX,huaweicloud.com,DIRECT",
+      "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,repo.huaweicloud.com,REJECT"
+    },
+    {
       "matched": "DOMAIN-SUFFIX,hujiang.com,DIRECT",
       "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,track.hujiang.com,REJECT"
@@ -10208,6 +10213,11 @@
     {
       "matched": "DOMAIN-SUFFIX,myqcloud.com,DIRECT",
       "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,xy2-1469461062.cos.ap-jakarta.myqcloud.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,myqcloud.com,DIRECT",
+      "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,xz-1507771301.cos.ap-singapore.myqcloud.com,REJECT"
     },
     {
@@ -12253,6 +12263,12 @@
       "reason": "existing routing target",
       "rule": "DOMAIN-SUFFIX,researchintel.com,REJECT",
       "target": "researchintel.com"
+    },
+    {
+      "matched": "DOMAIN-KEYWORD,sift,Claude",
+      "origin": "claude-page",
+      "reason": "existing protected domain scope",
+      "rule": "DOMAIN-SUFFIX,resiftrestis.com,REJECT"
     },
     {
       "reason": "existing routing target",
@@ -14594,6 +14610,11 @@
     {
       "matched": "DOMAIN-SUFFIX,volces.com,DIRECT",
       "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,dleoxp.tos-cn-beijing.volces.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,volces.com,DIRECT",
+      "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,qqwwaa.tos-cn-hongkong.volces.com,REJECT"
     },
     {
@@ -16327,7 +16348,7 @@
       "rule": "DOMAIN-SUFFIX,mf02.zybang.com,REJECT"
     }
   ],
-  "excluded_rule_count": 2826,
+  "excluded_rule_count": 2830,
   "insertion_after_base_rules": 150,
   "policy_counts": {
     "Claude": 23,
@@ -16335,11 +16356,11 @@
     "Muse": 15,
     "OpenAI": 25,
     "Overseas": 36303,
-    "REJECT": 97737,
+    "REJECT": 98371,
     "V3 Static Residential": 1
   },
-  "rule_count": 140324,
-  "rules_version": "846c371ee12938dff972cefe1fdbb3643310df4c728da68f10c86de0b3a791a2",
+  "rule_count": 140958,
+  "rules_version": "99dcafbcf412a8da3ea82950109caecc4cd27d65dd2bdc308a804a9c704c9373",
   "schema": 1,
-  "source_rule_count": 100562
+  "source_rule_count": 101200
 }
