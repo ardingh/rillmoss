@@ -1,5 +1,5 @@
 {
-  "added_rule_count": 98370,
+  "added_rule_count": 99622,
   "base_conf_sha256": "a1e93e06139dda6ec0f5856e18541177e5bb564f1ffbf1f8de0a9172bcae4f08",
   "base_rules_version": "c78c7c4288457605d2e4c55fb5423ea0352c2abcae8ed3b40d7751ff6479db97",
   "checked_existing_hosts": 80851,
@@ -2842,11 +2842,6 @@
       "target": "51yes.com"
     },
     {
-      "reason": "existing routing target",
-      "rule": "DOMAIN-SUFFIX,52av.be,REJECT",
-      "target": "52av.be"
-    },
-    {
       "matched": "DOMAIN-SUFFIX,52pk.com,DIRECT",
       "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,5y9nfpes.52pk.com,REJECT"
@@ -3654,6 +3649,11 @@
     {
       "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
       "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,2026eww.oss-cn-hongkong.aliyuncs.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
+      "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,26usdm.oss-cn-beijing.aliyuncs.com,REJECT"
     },
     {
@@ -3664,17 +3664,17 @@
     {
       "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
       "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,aisizhushouaisl.oss-cn-hongkong.aliyuncs.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
+      "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,baolongwes.oss-ap-southeast-1.aliyuncs.com,REJECT"
     },
     {
       "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
       "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,boitim.oss-eu-west-2.aliyuncs.com,REJECT"
-    },
-    {
-      "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
-      "reason": "existing direct domain scope",
-      "rule": "DOMAIN-SUFFIX,chromesex64.oss-cn-hongkong.aliyuncs.com,REJECT"
     },
     {
       "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
@@ -3699,12 +3699,27 @@
     {
       "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
       "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,easy-chat-168.oss-cn-hongkong.aliyuncs.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
+      "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,fs-uc-nearme-com-cn.oss-cn-hangzhou.aliyuncs.com,REJECT"
     },
     {
       "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
       "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,gaode11223.oss-ap-southeast-7.aliyuncs.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
+      "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,guanfangapp.oss-ap-southeast-1.aliyuncs.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
+      "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,guanwang1688.oss-ap-southeast-1.aliyuncs.com,REJECT"
     },
     {
       "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
@@ -3745,11 +3760,6 @@
       "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
       "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,ruikeja-mobileoffice.oss-cn-hangzhou.aliyuncs.com,REJECT"
-    },
-    {
-      "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
-      "reason": "existing direct domain scope",
-      "rule": "DOMAIN-SUFFIX,v2rabhrpc.oss-ap-southeast-1.aliyuncs.com,REJECT"
     },
     {
       "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
@@ -7700,11 +7710,6 @@
       "rule": "DOMAIN-SUFFIX,ipengtai.huanqiu.com,REJECT"
     },
     {
-      "matched": "DOMAIN-SUFFIX,huaweicloud.com,DIRECT",
-      "reason": "existing direct domain scope",
-      "rule": "DOMAIN-SUFFIX,repo.huaweicloud.com,REJECT"
-    },
-    {
       "matched": "DOMAIN-SUFFIX,hujiang.com,DIRECT",
       "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,track.hujiang.com,REJECT"
@@ -10129,6 +10134,11 @@
       "matched": "DOMAIN-SUFFIX,myqcloud.com,DIRECT",
       "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,ggtp-1255424916.cos.ap-chengdu.myqcloud.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,myqcloud.com,DIRECT",
+      "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,asd123456-1511914515.cos.ap-shanghai.myqcloud.com,REJECT"
     },
     {
       "matched": "DOMAIN-SUFFIX,myqcloud.com,DIRECT",
@@ -16308,11 +16318,6 @@
       "rule": "DOMAIN-SUFFIX,log.zongheng.com,REJECT"
     },
     {
-      "matched": "DOMAIN-SUFFIX,zongheng.com,DIRECT",
-      "reason": "existing direct domain scope",
-      "rule": "DOMAIN-SUFFIX,static.zongheng.com,REJECT"
-    },
-    {
       "reason": "existing routing target",
       "rule": "DOMAIN-SUFFIX,zononi.com,REJECT",
       "target": "rillmoss-check.zononi.com"
@@ -16348,7 +16353,7 @@
       "rule": "DOMAIN-SUFFIX,mf02.zybang.com,REJECT"
     }
   ],
-  "excluded_rule_count": 2830,
+  "excluded_rule_count": 2831,
   "insertion_after_base_rules": 150,
   "policy_counts": {
     "Claude": 23,
@@ -16356,11 +16361,11 @@
     "Muse": 15,
     "OpenAI": 25,
     "Overseas": 36303,
-    "REJECT": 98371,
+    "REJECT": 99623,
     "V3 Static Residential": 1
   },
-  "rule_count": 140958,
-  "rules_version": "99dcafbcf412a8da3ea82950109caecc4cd27d65dd2bdc308a804a9c704c9373",
+  "rule_count": 142210,
+  "rules_version": "194b48feea05fcabbf764f3d683b9f48fcf19d90a163223a4c4277616d8d401e",
   "schema": 1,
-  "source_rule_count": 101200
+  "source_rule_count": 102453
 }
