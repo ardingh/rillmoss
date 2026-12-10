@@ -106,10 +106,10 @@
     }
   },
   "candidate_rules_version": "c78c7c4288457605d2e4c55fb5423ea0352c2abcae8ed3b40d7751ff6479db97",
-  "checked_at": "2026-12-09T11:13:18+00:00",
+  "checked_at": "2026-12-10T14:23:59+00:00",
   "current_rules_version": "c78c7c4288457605d2e4c55fb5423ea0352c2abcae8ed3b40d7751ff6479db97",
   "publication_enabled": true,
   "rules_changed": false,
-  "run_url": "https://github.com/ardingh/rillmoss/actions/runs/48287381137",
+  "run_url": "https://github.com/ardingh/rillmoss/actions/runs/48565740474",
   "status": "passed"
 }
