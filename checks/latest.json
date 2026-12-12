@@ -1,9 +1,9 @@
 {
   "bundle_applied": false,
-  "checked_at": "2026-12-11T14:59:40+00:00",
+  "checked_at": "2026-12-12T14:44:37+00:00",
   "current_rules_version": "c78c7c4288457605d2e4c55fb5423ea0352c2abcae8ed3b40d7751ff6479db97",
   "error": "claude-ips: Unrecognized content in inbound code block",
   "publication_enabled": true,
-  "run_url": "https://github.com/ardingh/rillmoss/actions/runs/48807218059",
+  "run_url": "https://github.com/ardingh/rillmoss/actions/runs/48986693422",
   "status": "failed"
 }
