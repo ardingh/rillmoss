@@ -162,7 +162,7 @@ class Blocks(HTMLParser):
             self.blocks.append("".join(self.pre))
             self.pre = None
         if tag == "code" and self.code is not None:
-            self.ip_codes.append("".join(self.code).strip())
+            self.ip_codes.append(("".join(self.code).strip(), self.pre is not None))
             self.code = None
 
 
@@ -186,11 +186,16 @@ def inbound(text, approved):
     if page.inbound_count != 1 or not page.saw_outbound:
         raise Invalid("Claude inbound section structure changed")
     networks = []
-    for code in page.ip_codes:
-        try:
-            networks.append(str(ipaddress.ip_network(code)))
-        except ValueError as e:
-            raise Invalid("Unrecognized content in inbound code block") from e
+    for code, in_pre in page.ip_codes:
+        # Only the documented inline login hints are prose. Older pages also
+        # use inline code for CIDRs, so validate those alongside multiline lists.
+        if not in_pre and code in {"hcaptcha.com", "*.hcaptcha.com"}:
+            continue
+        for line in code.split("\n"):
+            try:
+                networks.append(str(ipaddress.ip_network(line.strip())))
+            except ValueError as e:
+                raise Invalid("Unrecognized content in inbound code block") from e
     if sorted(networks) != sorted(approved):
         raise Invalid("Official Claude inbound ranges changed; review required")
     return [rule(f"IP-CIDR,{n},no-resolve") for n in networks]

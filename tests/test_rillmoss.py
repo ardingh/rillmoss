@@ -71,6 +71,29 @@ IP-ASN,399358,no-resolve</pre>"""
             with self.subTest(text=bad), self.assertRaises(Invalid):
                 parse.inbound(bad, expected)
 
+    def test_official_inbound_multiline_blocks_and_inline_login_hosts(self):
+        text = ('<h2 id="inbound-ip-addresses">Inbound</h2>'
+                '<p>Allow <code>hcaptcha.com</code> and <code>*.hcaptcha.com</code>.</p>'
+                '<h3>IPv4</h3><pre data-code-source=""><code>160.79.104.0/23\n'
+                '<span>153.61.224.0/22</span></code></pre>'
+                '<h3>IPv6</h3><pre><code>2607:6bc0::/48</code></pre>'
+                '<h2 id="outbound-ip-addresses">Outbound</h2>'
+                '<pre><code>160.79.104.0/21</code></pre>')
+        expected = ["160.79.104.0/23", "153.61.224.0/22", "2607:6bc0::/48"]
+        self.assertEqual(parse.inbound(text, expected), [
+            Rule("IP-CIDR", expected[0], ("no-resolve",)),
+            Rule("IP-CIDR", expected[1], ("no-resolve",)),
+            Rule("IP-CIDR6", expected[2], ("no-resolve",)),
+        ])
+        for extra in ("192.0.2.0/24", expected[1], "153.61.224.0/99", "hcaptcha.com", "# ignored"):
+            with self.subTest(extra=extra), self.assertRaises(Invalid):
+                parse.inbound(text.replace("</span>", "</span>\n" + extra), expected)
+        for bad in (text.replace(expected[1], ""), text.replace(expected[0], "160.79.104.0/21"),
+                    text.replace("*.hcaptcha.com", "192.0.2.0/24"),
+                    text.replace("*.hcaptcha.com", "unexpected text")):
+            with self.subTest(text=bad), self.assertRaises(Invalid):
+                parse.inbound(bad, expected)
+
     def test_unknown_base_rules_cannot_be_silently_skipped(self):
         text = "[General]\nipv6 = true\n[Proxy Group]\nx = select,node\n[Rule]\nUNSUPPORTED,example.com,DIRECT\n"
         with self.assertRaises(Invalid):
