@@ -519,6 +519,76 @@
       "target": "check.claude.app"
     },
     {
+      "actual": "Claude",
+      "expected": "Claude",
+      "matched": "hcaptcha.com",
+      "source": "Claude personal",
+      "target": "hcaptcha.com"
+    },
+    {
+      "actual": "Claude",
+      "expected": "Claude",
+      "matched": "hcaptcha.com",
+      "source": "Claude personal",
+      "target": "check.hcaptcha.com"
+    },
+    {
+      "actual": "OpenAI",
+      "expected": "OpenAI",
+      "matched": "oaistatsig.com",
+      "source": "OpenAI personal",
+      "target": "oaistatsig.com"
+    },
+    {
+      "actual": "OpenAI",
+      "expected": "OpenAI",
+      "matched": "oaistatsig.com",
+      "source": "OpenAI personal",
+      "target": "check.oaistatsig.com"
+    },
+    {
+      "actual": "OpenAI",
+      "expected": "OpenAI",
+      "matched": "workos.com",
+      "source": "OpenAI personal",
+      "target": "workos.com"
+    },
+    {
+      "actual": "OpenAI",
+      "expected": "OpenAI",
+      "matched": "workos.com",
+      "source": "OpenAI personal",
+      "target": "check.workos.com"
+    },
+    {
+      "actual": "OpenAI",
+      "expected": "OpenAI",
+      "matched": "workoscdn.com",
+      "source": "OpenAI personal",
+      "target": "workoscdn.com"
+    },
+    {
+      "actual": "OpenAI",
+      "expected": "OpenAI",
+      "matched": "workoscdn.com",
+      "source": "OpenAI personal",
+      "target": "check.workoscdn.com"
+    },
+    {
+      "actual": "OpenAI",
+      "expected": "OpenAI",
+      "matched": "authkit.app",
+      "source": "OpenAI personal",
+      "target": "authkit.app"
+    },
+    {
+      "actual": "OpenAI",
+      "expected": "OpenAI",
+      "matched": "authkit.app",
+      "source": "OpenAI personal",
+      "target": "check.authkit.app"
+    },
+    {
       "actual": "Muse",
       "expected": "Muse",
       "matched": "muse.ai",
@@ -699,6 +769,104 @@
       "matched": "instagr.am",
       "source": "Muse",
       "target": "check.instagr.am"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "threads.net",
+      "source": "Muse",
+      "target": "threads.net"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "threads.net",
+      "source": "Muse",
+      "target": "check.threads.net"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "threads.com",
+      "source": "Muse",
+      "target": "threads.com"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "threads.com",
+      "source": "Muse",
+      "target": "check.threads.com"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "messenger.com",
+      "source": "Muse",
+      "target": "messenger.com"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "messenger.com",
+      "source": "Muse",
+      "target": "check.messenger.com"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "fb.com",
+      "source": "Muse",
+      "target": "fb.com"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "fb.com",
+      "source": "Muse",
+      "target": "check.fb.com"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "fb.me",
+      "source": "Muse",
+      "target": "fb.me"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "fb.me",
+      "source": "Muse",
+      "target": "check.fb.me"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "m.me",
+      "source": "Muse",
+      "target": "m.me"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "m.me",
+      "source": "Muse",
+      "target": "check.m.me"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "tfbnw.net",
+      "source": "Muse",
+      "target": "tfbnw.net"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "tfbnw.net",
+      "source": "Muse",
+      "target": "check.tfbnw.net"
     },
     {
       "actual": "DIRECT",
@@ -888,6 +1056,55 @@
       "matched": "instagr.am",
       "source": "Muse",
       "target": "rillmoss-check.instagr.am"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "threads.net",
+      "source": "Muse",
+      "target": "rillmoss-check.threads.net"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "threads.com",
+      "source": "Muse",
+      "target": "rillmoss-check.threads.com"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "messenger.com",
+      "source": "Muse",
+      "target": "rillmoss-check.messenger.com"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "fb.com",
+      "source": "Muse",
+      "target": "rillmoss-check.fb.com"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "fb.me",
+      "source": "Muse",
+      "target": "rillmoss-check.fb.me"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "m.me",
+      "source": "Muse",
+      "target": "rillmoss-check.m.me"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "tfbnw.net",
+      "source": "Muse",
+      "target": "rillmoss-check.tfbnw.net"
     },
     {
       "actual": "Muse",
@@ -3510,7 +3727,7 @@
     "domestic_target_count": 56,
     "protected_priority_rules": 59
   },
-  "duplicate_count": 4823,
+  "duplicate_count": 4832,
   "duplicates": [
     {
       "kept": "openai-base",
@@ -3560,6 +3777,16 @@
     {
       "kept": "Muse",
       "removed": "facebook",
+      "rule": "DOMAIN-SUFFIX,fb.com"
+    },
+    {
+      "kept": "Muse",
+      "removed": "facebook",
+      "rule": "DOMAIN-SUFFIX,fb.me"
+    },
+    {
+      "kept": "Muse",
+      "removed": "facebook",
       "rule": "DOMAIN-SUFFIX,fbcdn.net"
     },
     {
@@ -3581,6 +3808,16 @@
       "kept": "Muse",
       "removed": "facebook",
       "rule": "DOMAIN-SUFFIX,instagram.com"
+    },
+    {
+      "kept": "Muse",
+      "removed": "facebook",
+      "rule": "DOMAIN-SUFFIX,m.me"
+    },
+    {
+      "kept": "Muse",
+      "removed": "facebook",
+      "rule": "DOMAIN-SUFFIX,messenger.com"
     },
     {
       "kept": "Muse",
@@ -18303,6 +18540,11 @@
       "rule": "DOMAIN-SUFFIX,oaistatic.com"
     },
     {
+      "kept": "OpenAI personal",
+      "removed": "global",
+      "rule": "DOMAIN-SUFFIX,oaistatsig.com"
+    },
+    {
       "kept": "openai-base",
       "removed": "global",
       "rule": "DOMAIN-SUFFIX,oaiusercontent.com"
@@ -21413,6 +21655,11 @@
       "rule": "DOMAIN-SUFFIX,texture.com"
     },
     {
+      "kept": "Muse",
+      "removed": "global",
+      "rule": "DOMAIN-SUFFIX,tfbnw.net"
+    },
+    {
       "kept": "microsoft",
       "removed": "global",
       "rule": "DOMAIN-SUFFIX,tfsallin.net"
@@ -24263,12 +24510,12 @@
       "rule": "DOMAIN-SUFFIX,fast.com"
     },
     {
-      "kept": "facebook",
+      "kept": "Muse",
       "removed": "global",
       "rule": "DOMAIN-SUFFIX,fb.com"
     },
     {
-      "kept": "facebook",
+      "kept": "Muse",
       "removed": "global",
       "rule": "DOMAIN-SUFFIX,fb.me"
     },
@@ -25628,6 +25875,11 @@
       "rule": "DOMAIN-SUFFIX,hbomax.com"
     },
     {
+      "kept": "Claude personal",
+      "removed": "global",
+      "rule": "DOMAIN-SUFFIX,hcaptcha.com"
+    },
+    {
       "kept": "game",
       "removed": "global",
       "rule": "DOMAIN-SUFFIX,helpshift.com"
@@ -25738,7 +25990,7 @@
       "rule": "DOMAIN-SUFFIX,llnwd.net"
     },
     {
-      "kept": "facebook",
+      "kept": "Muse",
       "removed": "global",
       "rule": "DOMAIN-SUFFIX,m.me"
     },
@@ -25758,7 +26010,7 @@
       "rule": "DOMAIN-SUFFIX,media-amazon.com"
     },
     {
-      "kept": "facebook",
+      "kept": "Muse",
       "removed": "global",
       "rule": "DOMAIN-SUFFIX,messenger.com"
     },
@@ -26196,6 +26448,16 @@
       "kept": "google",
       "removed": "global",
       "rule": "DOMAIN-SUFFIX,thinkwithgoogle.com"
+    },
+    {
+      "kept": "Muse",
+      "removed": "global",
+      "rule": "DOMAIN-SUFFIX,threads.com"
+    },
+    {
+      "kept": "Muse",
+      "removed": "global",
+      "rule": "DOMAIN-SUFFIX,threads.net"
     },
     {
       "kept": "tiktok",
@@ -27629,11 +27891,11 @@
     }
   ],
   "policy_counts": {
-    "Claude": 23,
+    "Claude": 24,
     "DIRECT": 6218,
-    "Muse": 15,
-    "OpenAI": 25,
-    "Overseas": 36303,
+    "Muse": 22,
+    "OpenAI": 29,
+    "Overseas": 36296,
     "REJECT": 1,
     "V3 Static Residential": 1
   },
@@ -27644,8 +27906,8 @@
       "source": "tiktok"
     }
   ],
-  "rule_count": 42588,
-  "rules_version": "c78c7c4288457605d2e4c55fb5423ea0352c2abcae8ed3b40d7751ff6479db97",
+  "rule_count": 42593,
+  "rules_version": "41d22bedcc76a461d318c277bfb16550356096410da250c806dad9d7b02f9b98",
   "schema": 1,
   "source_counts": {
     "amazon": 205,

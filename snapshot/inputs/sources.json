@@ -11,6 +11,12 @@
       "rule": "DOMAIN-SUFFIX,goog,Overseas"
     },
     {
+      "rule": "DOMAIN,imasdk.googleapis.com,Overseas"
+    },
+    {
+      "rule": "DOMAIN-SUFFIX,branch.io,Overseas"
+    },
+    {
       "policy": "Overseas",
       "source": "youtube"
     },

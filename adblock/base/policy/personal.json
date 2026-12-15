@@ -119,7 +119,8 @@
     "policy": "V3 Static Residential"
   },
   "claude_domain_suffixes": [
-    "claude.app"
+    "claude.app",
+    "hcaptcha.com"
   ],
   "claude_inbound": [
     "160.79.104.0/23",
@@ -130,6 +131,7 @@
     "DOMAIN-SUFFIX,anthropic.com",
     "DOMAIN-SUFFIX,claude.ai",
     "DOMAIN-SUFFIX,claude.app",
+    "DOMAIN-SUFFIX,hcaptcha.com",
     "DOMAIN-SUFFIX,claude.com",
     "DOMAIN-SUFFIX,clau.de",
     "DOMAIN-SUFFIX,claudemcpclient.com",
@@ -1669,9 +1671,26 @@
     "DOMAIN-SUFFIX,fbsbx.com",
     "DOMAIN-SUFFIX,cdninstagram.com",
     "DOMAIN-SUFFIX,igcdn.com",
-    "DOMAIN-SUFFIX,instagr.am"
+    "DOMAIN-SUFFIX,instagr.am",
+    "DOMAIN-SUFFIX,threads.net",
+    "DOMAIN-SUFFIX,threads.com",
+    "DOMAIN-SUFFIX,messenger.com",
+    "DOMAIN-SUFFIX,fb.com",
+    "DOMAIN-SUFFIX,fb.me",
+    "DOMAIN-SUFFIX,m.me",
+    "DOMAIN-SUFFIX,tfbnw.net"
+  ],
+  "openai_domain_suffixes": [
+    "oaistatsig.com",
+    "workos.com",
+    "workoscdn.com",
+    "authkit.app"
   ],
   "openai_required_rules": [
+    "DOMAIN-SUFFIX,oaistatsig.com",
+    "DOMAIN-SUFFIX,workos.com",
+    "DOMAIN-SUFFIX,workoscdn.com",
+    "DOMAIN-SUFFIX,authkit.app",
     "DOMAIN-SUFFIX,chat.com",
     "DOMAIN-SUFFIX,chatgpt.com",
     "DOMAIN-SUFFIX,livekit.cloud",

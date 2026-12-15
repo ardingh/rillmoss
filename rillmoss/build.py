@@ -20,7 +20,11 @@ MUSE_RULES = (Rule("DOMAIN-SUFFIX", "muse.ai"), Rule("DOMAIN-SUFFIX", "metaaivm.
               Rule("DOMAIN-SUFFIX", "facebook.com"), Rule("DOMAIN-SUFFIX", "instagram.com"),
               Rule("DOMAIN-SUFFIX", "fbcdn.net"), Rule("DOMAIN-SUFFIX", "facebook.net"),
               Rule("DOMAIN-SUFFIX", "fbsbx.com"), Rule("DOMAIN-SUFFIX", "cdninstagram.com"),
-              Rule("DOMAIN-SUFFIX", "igcdn.com"), Rule("DOMAIN-SUFFIX", "instagr.am"))
+              Rule("DOMAIN-SUFFIX", "igcdn.com"), Rule("DOMAIN-SUFFIX", "instagr.am"),
+              Rule("DOMAIN-SUFFIX", "threads.net"), Rule("DOMAIN-SUFFIX", "threads.com"),
+              Rule("DOMAIN-SUFFIX", "messenger.com"), Rule("DOMAIN-SUFFIX", "fb.com"),
+              Rule("DOMAIN-SUFFIX", "fb.me"), Rule("DOMAIN-SUFFIX", "m.me"),
+              Rule("DOMAIN-SUFFIX", "tfbnw.net"))
 UPDATE_URL = "https://raw.githubusercontent.com/ardingh/rillmoss/main/rillmoss.conf"
 THS = ["10jqka.com.cn", "hexin.cn"] + [f"{x}.10jqka.com.cn" for x in
        ("data", "t", "news", "q", "basic", "moni", "upass", "user", "search", "5188.money")]
@@ -110,9 +114,9 @@ def compose(parsed, manifest, personal):
     order = personal["ai_rule_order"]
     if order != ["Claude", "OpenAI"]:
         raise Invalid("AI rule order must preserve the approved Claude-first priority")
-    for domain in personal.get("claude_domain_suffixes", []):
-        add(parse.rule(f"DOMAIN-SUFFIX,{domain}"), "Claude", "Claude personal", required=True)
     for policy in order:
+        for domain in personal.get(f"{policy.lower()}_domain_suffixes", []):
+            add(parse.rule(f"DOMAIN-SUFFIX,{domain}"), policy, f"{policy} personal", required=True)
         for sid in AI_SOURCES[policy]:
             for r in parsed[sid]:
                 if r.value == "humb.apple.com":
@@ -121,7 +125,7 @@ def compose(parsed, manifest, personal):
                 add(r, policy, sid)
     muse_rules = tuple(parse.rule(text) for text in personal["muse_rules"])
     if muse_rules != MUSE_RULES:
-        raise Invalid("Muse rules must retain the fifteen approved domain suffixes")
+        raise Invalid("Muse rules must retain the twenty-two approved domain suffixes")
     for r in muse_rules:
         add(r, "Muse", "Muse", required=True)
     # Exact personal exceptions follow the residential groups. A conflict with Claude
@@ -228,6 +232,8 @@ def constraints(entries, personal, parsed):
     }
     for domain in personal.get("claude_domain_suffixes", []):
         expected.update({domain: "Claude", "check." + domain: "Claude"})
+    for domain in personal.get("openai_domain_suffixes", []):
+        expected.update({domain: "OpenAI", "check." + domain: "OpenAI"})
     for rule in MUSE_RULES:
         expected.update({rule.value: "Muse", "check." + rule.value: "Muse"})
     expected.update({d: "DIRECT" for d in THS})

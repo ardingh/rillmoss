@@ -145,6 +145,36 @@ class AdvertisingTests(unittest.TestCase):
                             and row["reason"] == "existing routing target"
                             for row in report["excluded"]))
 
+    def test_hcaptcha_openai_muse_and_functional_guards_survive_ad_variant(self):
+        extra = DATA + (b"DOMAIN-SUFFIX,a.hcaptcha.com\n"
+                        b"DOMAIN-SUFFIX,ab.oaistatsig.com\n"
+                        b"DOMAIN-SUFFIX,cdn.workos.com\n"
+                        b"DOMAIN-SUFFIX,telemetry.threads.net\n"
+                        b"DOMAIN-SUFFIX,imasdk.googleapis.com\n"
+                        b"DOMAIN-SUFFIX,crashlyticsreports-pa.googleapis.com\n"
+                        b"DOMAIN-SUFFIX,branch.io\n")
+        changed_policy = dict(policy(), reviewed_count=len(extra.splitlines()))
+        conf, report = adblock.derive(self.root / "adblock/base", extra, changed_policy,
+                                      (self.root / "adblock/raw/anti-ad-license.txt").read_bytes())
+        entries = [(parse.rule(",".join(line.split(",")[:2] + line.split(",")[3:])), line.split(",")[2], "fixture")
+                   for line in parse.sections(conf)["Rule"] if line.split(",")[0] not in {"GEOIP", "FINAL"}]
+        routes = guard.DomainRoutes(entries)
+        self.assertEqual(routes.match("a.hcaptcha.com")[1], "Claude")
+        self.assertEqual(routes.match("hcaptcha.com")[1], "Claude")
+        self.assertEqual(routes.match("ab.oaistatsig.com")[1], "OpenAI")
+        self.assertEqual(routes.match("cdn.workos.com")[1], "OpenAI")
+        self.assertEqual(routes.match("authkit.app")[1], "OpenAI")
+        self.assertEqual(routes.match("telemetry.threads.net")[1], "Muse")
+        self.assertEqual(routes.match("www.threads.com")[1], "Muse")
+        self.assertEqual(routes.match("imasdk.googleapis.com")[1], "Overseas")
+        self.assertEqual(routes.match("branch.io")[1], "Overseas")
+        self.assertEqual(routes.match("app.branch.io")[1], "Overseas")
+        self.assertEqual(routes.match("crashlyticsreports-pa.googleapis.com")[1], "REJECT")
+        excluded = {row["rule"]: row["reason"] for row in report["excluded"]}
+        self.assertEqual(excluded["DOMAIN-SUFFIX,a.hcaptcha.com,REJECT"], "existing protected domain scope")
+        self.assertEqual(excluded["DOMAIN-SUFFIX,imasdk.googleapis.com,REJECT"], "existing routing target")
+        self.assertEqual(excluded["DOMAIN-SUFFIX,branch.io,REJECT"], "existing routing target")
+
     def test_unsafe_formats_count_anomalies_and_policy_changes_are_rejected(self):
         for text in (b"DOMAIN-KEYWORD,openx", b"DOMAIN-SUFFIX,com", b"DOMAIN-SUFFIX,*.example.net",
                      b"IP-CIDR,1.2.3.0/24", b"DOMAIN-SUFFIX,example.net,REJECT", b"<html>503</html>"):

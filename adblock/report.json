@@ -1,8 +1,8 @@
 {
-  "added_rule_count": 99092,
-  "base_conf_sha256": "a1e93e06139dda6ec0f5856e18541177e5bb564f1ffbf1f8de0a9172bcae4f08",
-  "base_rules_version": "c78c7c4288457605d2e4c55fb5423ea0352c2abcae8ed3b40d7751ff6479db97",
-  "checked_existing_hosts": 80851,
+  "added_rule_count": 99089,
+  "base_conf_sha256": "c061123a1eddea29b1c6c3384fc27d29986ab2af15387e4fe8cb137e67946172",
+  "base_rules_version": "41d22bedcc76a461d318c277bfb16550356096410da250c806dad9d7b02f9b98",
+  "checked_existing_hosts": 80872,
   "checks": [
     {
       "actual": "Overseas",
@@ -425,6 +425,76 @@
       "target": "check.claude.app"
     },
     {
+      "actual": "Claude",
+      "expected": "Claude",
+      "matched": "hcaptcha.com",
+      "source": "Claude personal",
+      "target": "hcaptcha.com"
+    },
+    {
+      "actual": "Claude",
+      "expected": "Claude",
+      "matched": "hcaptcha.com",
+      "source": "Claude personal",
+      "target": "check.hcaptcha.com"
+    },
+    {
+      "actual": "OpenAI",
+      "expected": "OpenAI",
+      "matched": "oaistatsig.com",
+      "source": "OpenAI personal",
+      "target": "oaistatsig.com"
+    },
+    {
+      "actual": "OpenAI",
+      "expected": "OpenAI",
+      "matched": "oaistatsig.com",
+      "source": "OpenAI personal",
+      "target": "check.oaistatsig.com"
+    },
+    {
+      "actual": "OpenAI",
+      "expected": "OpenAI",
+      "matched": "workos.com",
+      "source": "OpenAI personal",
+      "target": "workos.com"
+    },
+    {
+      "actual": "OpenAI",
+      "expected": "OpenAI",
+      "matched": "workos.com",
+      "source": "OpenAI personal",
+      "target": "check.workos.com"
+    },
+    {
+      "actual": "OpenAI",
+      "expected": "OpenAI",
+      "matched": "workoscdn.com",
+      "source": "OpenAI personal",
+      "target": "workoscdn.com"
+    },
+    {
+      "actual": "OpenAI",
+      "expected": "OpenAI",
+      "matched": "workoscdn.com",
+      "source": "OpenAI personal",
+      "target": "check.workoscdn.com"
+    },
+    {
+      "actual": "OpenAI",
+      "expected": "OpenAI",
+      "matched": "authkit.app",
+      "source": "OpenAI personal",
+      "target": "authkit.app"
+    },
+    {
+      "actual": "OpenAI",
+      "expected": "OpenAI",
+      "matched": "authkit.app",
+      "source": "OpenAI personal",
+      "target": "check.authkit.app"
+    },
+    {
       "actual": "Muse",
       "expected": "Muse",
       "matched": "muse.ai",
@@ -605,6 +675,104 @@
       "matched": "instagr.am",
       "source": "Muse",
       "target": "check.instagr.am"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "threads.net",
+      "source": "Muse",
+      "target": "threads.net"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "threads.net",
+      "source": "Muse",
+      "target": "check.threads.net"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "threads.com",
+      "source": "Muse",
+      "target": "threads.com"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "threads.com",
+      "source": "Muse",
+      "target": "check.threads.com"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "messenger.com",
+      "source": "Muse",
+      "target": "messenger.com"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "messenger.com",
+      "source": "Muse",
+      "target": "check.messenger.com"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "fb.com",
+      "source": "Muse",
+      "target": "fb.com"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "fb.com",
+      "source": "Muse",
+      "target": "check.fb.com"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "fb.me",
+      "source": "Muse",
+      "target": "fb.me"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "fb.me",
+      "source": "Muse",
+      "target": "check.fb.me"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "m.me",
+      "source": "Muse",
+      "target": "m.me"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "m.me",
+      "source": "Muse",
+      "target": "check.m.me"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "tfbnw.net",
+      "source": "Muse",
+      "target": "tfbnw.net"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "tfbnw.net",
+      "source": "Muse",
+      "target": "check.tfbnw.net"
     },
     {
       "actual": "DIRECT",
@@ -794,6 +962,55 @@
       "matched": "instagr.am",
       "source": "Muse",
       "target": "rillmoss-check.instagr.am"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "threads.net",
+      "source": "Muse",
+      "target": "rillmoss-check.threads.net"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "threads.com",
+      "source": "Muse",
+      "target": "rillmoss-check.threads.com"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "messenger.com",
+      "source": "Muse",
+      "target": "rillmoss-check.messenger.com"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "fb.com",
+      "source": "Muse",
+      "target": "rillmoss-check.fb.com"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "fb.me",
+      "source": "Muse",
+      "target": "rillmoss-check.fb.me"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "m.me",
+      "source": "Muse",
+      "target": "rillmoss-check.m.me"
+    },
+    {
+      "actual": "Muse",
+      "expected": "Muse",
+      "matched": "tfbnw.net",
+      "source": "Muse",
+      "target": "rillmoss-check.tfbnw.net"
     },
     {
       "actual": "Muse",
@@ -5629,6 +5846,11 @@
     },
     {
       "reason": "existing routing target",
+      "rule": "DOMAIN-SUFFIX,branch.io,REJECT",
+      "target": "branch.io"
+    },
+    {
+      "reason": "existing routing target",
       "rule": "DOMAIN-SUFFIX,braze.com,REJECT",
       "target": "braze.com"
     },
@@ -7321,6 +7543,11 @@
     },
     {
       "reason": "existing routing target",
+      "rule": "DOMAIN-SUFFIX,imasdk.googleapis.com,REJECT",
+      "target": "imasdk.googleapis.com"
+    },
+    {
+      "reason": "existing routing target",
       "rule": "DOMAIN-SUFFIX,googlecommerce.com,REJECT",
       "target": "googlecommerce.com"
     },
@@ -7493,6 +7720,12 @@
       "reason": "existing routing target",
       "rule": "DOMAIN-SUFFIX,hao222.com,REJECT",
       "target": "hao222.com"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,hcaptcha.com,Claude",
+      "origin": "Claude personal",
+      "reason": "existing protected domain scope",
+      "rule": "DOMAIN-SUFFIX,a.hcaptcha.com,REJECT"
     },
     {
       "matched": "DOMAIN-KEYWORD,baidu,DIRECT",
@@ -16344,19 +16577,19 @@
       "rule": "DOMAIN-SUFFIX,mf02.zybang.com,REJECT"
     }
   ],
-  "excluded_rule_count": 2829,
-  "insertion_after_base_rules": 150,
+  "excluded_rule_count": 2832,
+  "insertion_after_base_rules": 162,
   "policy_counts": {
-    "Claude": 23,
+    "Claude": 24,
     "DIRECT": 6218,
-    "Muse": 15,
-    "OpenAI": 25,
-    "Overseas": 36303,
-    "REJECT": 99093,
+    "Muse": 22,
+    "OpenAI": 29,
+    "Overseas": 36296,
+    "REJECT": 99090,
     "V3 Static Residential": 1
   },
-  "rule_count": 141680,
-  "rules_version": "1e445ff9c75cb91dca7c890bd8d9b949bfd63ef6a21ad947060a3322a8470462",
+  "rule_count": 141682,
+  "rules_version": "7750ad226089ebfdb990bc20344d0450b89e6eeb816de6f7e10d0e2ba04c1cbb",
   "schema": 1,
   "source_rule_count": 101921
 }

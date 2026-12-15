@@ -11,9 +11,9 @@
 | 分类 | 保留 / 修改 / 替换 / 删减 |
 |---|---|
 | R01 苹果 | 保留完整 Apple 列表并固定 DIRECT；补充 Apple / iCloud / CloudKit 同步域名，`humb.apple.com` 明确直连。Apple 原始列表仍在原来的相对位置，只有明确核心例外前置。普通 Siri、听写、搜索不再进入混合 AI 分组。 |
-| R02 OpenAI | 替换混合 AI 入口：仅提取打底 AI 文件的 ChatGPT 段，合并 ACL4SSR OpenAi.list；统一 OpenAI 住宅分组，覆盖 ChatGPT / OpenAI / Codex 共用端点。 |
-| R02 Claude | 新增独立住宅分组。只采用指定页面的类型前缀规则块中的域名规则；采用已审核的官方入站 IPv4 `160.79.104.0/23`、`153.61.224.0/22` 与 IPv6 `2607:6bc0::/48`，加 `no-resolve`。 |
-| Muse | 独立住宅分组，覆盖 `muse.ai`、`metaaivm.com`、`meta.ai`、`metaaiusercontent.com`、`ecto1usercontent.com`、`meta-agents-apps.workers.dev`、`meta.com`、`facebook.com`、`instagram.com`、`fbcdn.net`、`facebook.net`、`fbsbx.com`、`cdninstagram.com`、`igcdn.com`、`instagr.am` 及其子域；放在 Claude / OpenAI 之后、普通底座之前。 |
+| R02 OpenAI | 替换混合 AI 入口：仅提取打底 AI 文件的 ChatGPT 段，合并 ACL4SSR OpenAi.list，并纳入个人确认的 `oaistatsig.com`、`workos.com`、`workoscdn.com`、`authkit.app` 后缀；统一 OpenAI 住宅分组，覆盖 ChatGPT / OpenAI / Codex 共用端点。 |
+| R02 Claude | 新增独立住宅分组。只采用指定页面的类型前缀规则块中的域名规则，并纳入个人确认的 `claude.app`、`hcaptcha.com` 后缀；采用已审核的官方入站 IPv4 `160.79.104.0/23`、`153.61.224.0/22` 与 IPv6 `2607:6bc0::/48`，加 `no-resolve`。 |
+| Muse | 独立住宅分组，覆盖 `muse.ai`、`metaaivm.com`、`meta.ai`、`metaaiusercontent.com`、`ecto1usercontent.com`、`meta-agents-apps.workers.dev`、`meta.com`、`facebook.com`、`instagram.com`、`fbcdn.net`、`facebook.net`、`fbsbx.com`、`cdninstagram.com`、`igcdn.com`、`instagr.am`、`threads.net`、`threads.com`、`messenger.com`、`fb.com`、`fb.me`、`m.me`、`tfbnw.net` 及其子域；放在 Claude / OpenAI 之后、普通底座之前。 |
 | Claude Check 检测 | 恢复旧规则的 `DOMAIN,api64.ipify.org,V3 Static Residential` 精确前置例外；只改变此检测域名，其他 ipify.org 域名仍按通用规则分流。个人输入保存为 `claude_check_probe`，本次不改 Claude Check 配置。 |
 | R03 同花顺 | 补充原始 12 条 DIRECT；不因父域覆盖删掉子域条目。 |
 | R04 懂球帝 | 补充 `DOMAIN-KEYWORD,apimg.qunliao.info,REJECT` 作为去广告起点。后续按广告和正常内容实测增补，不承诺单条规则去尽全部广告。 |
@@ -26,7 +26,7 @@
 
 AI 规则先于普通 Apple 与通用国内规则；`humb.apple.com` 例外更早。其余保留来源按打底相对顺序展开。一般精确重复仍只保留最先的一条，不做父域压缩；OpenAI / Claude 之间的共享条目例外，两组分别保留独立副本，各组内仍精确去重。当前匹配顺序为 Claude 在前，共享条目优先命中 Claude；OpenAI 的独立副本完整保留。共享认证、监控、客服等依赖被其他应用使用时也走住宅。
 
-OpenAI 不自动加入 WorkOS、`oaistatsig.com` 等待实测内容；不把官方允许列表当作第三个自动来源，不加入 `humb.apple.com`。Claude 保留 `datadog`、`sift` 关键词，不转换页面说明、NTP 建议、较宽网段或 ASN。官方入站网段发生变化时停止更新，交由核对。
+OpenAI 不把官方允许列表当作第三个自动来源，不加入 `humb.apple.com`（早先暂缓的 WorkOS 与 `oaistatsig.com` 已于 2026-12-15 经用户确认纳入个人后缀）。Claude 保留 `datadog`、`sift` 关键词，不转换页面说明、NTP 建议、较宽网段或 ASN。官方入站网段发生变化时停止更新，交由核对。
 
 保留已选 DNS、系统备用 DNS、Apple / iCloud 系统 DNS 指定及下列行为：
 
@@ -79,3 +79,9 @@ close-if-proxy-chain-missing = true
 2026-11-29：补齐 Antigravity 精确路由与 Google `.goog` 品牌顶级域兜底（不动 Claude、OpenAI/Codex 与 Muse 任何规则及优先级）：
 1. 在 `policy/sources.json` 的 `base_order` 前置 `DOMAIN,antigravity-unleash.goog,Overseas`，并紧随其后补入 `DOMAIN-SUFFIX,goog,Overseas`（与既有 `DOMAIN-SUFFIX,google,Overseas`、`DOMAIN-SUFFIX,youtube,Overseas` 一致，覆盖 Google 专属 `.goog` 品牌顶级域，避免未列出的 `*.goog` 域名穿透至末尾 `GEOIP,CN` 触发本地 DNS 解析）。
 2. 保留精确规则在前以固定去广告版 `existing routing target` 保护，双版本同步离线重建并补充回归测试。
+
+2026-12-15：经用户逐项确认，补齐 Claude 登录校验、OpenAI 灰度与 SSO 依赖、Muse 同账号体系域名及去广告两项功能误杀保护（不添加高频通用增量清单）：
+1. Claude 登录 hCaptcha 住宅统一与去广告防误杀：将官方登录浏览器校验要求的 `hcaptcha.com` 纳入 `claude_domain_suffixes` 归 `Claude` 静态住宅组（同步加入 `claude_required_rules`），消除登录主站与验证码出口分裂，并由去广告派生器按住宅保护范围自动剔除 `DOMAIN-SUFFIX,a.hcaptcha.com,REJECT`。其他站点的 hCaptcha 请求亦随同走静态住宅。
+2. OpenAI 官方灰度与 SSO 域名归入住宅：新增个人输入 `openai_domain_suffixes`，纳入 `oaistatsig.com`、`workos.com`、`workoscdn.com`、`authkit.app` 归 `OpenAI` 静态住宅组（同步加入 `openai_required_rules`），保持 `Claude` 在前、`OpenAI` 在后的既有优先级及全部原有规则、探针不变。
+3. Muse 同账号体系域名补齐：在 `muse_rules` 与 `build.MUSE_RULES` 增补 `threads.net`、`threads.com`、`messenger.com`、`fb.com`、`fb.me`、`m.me`、`tfbnw.net`（共 22 个后缀）归 `Muse` 静态住宅组；WhatsApp 仍保留原 `Overseas` 规则。
+4. 去广告功能误杀精确豁免：在 `policy/sources.json` 的 `base_order` 前置 `DOMAIN,imasdk.googleapis.com,Overseas` 与 `DOMAIN-SUFFIX,branch.io,Overseas`，借助 `existing routing target` 精确解除 anti-AD 对这两项视频 SDK / 深度链接域名的 `REJECT`，不影响 `googleapis.com` 下其他遥测子域拦截。

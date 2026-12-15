@@ -186,24 +186,48 @@ class PolicyTests(unittest.TestCase):
         checks = build.constraints(self.entries, self.personal, self.parsed)
         self.assertGreater(len(checks), 45)
 
-    def test_claude_app_uses_the_residential_route_independently_of_global_rules(self):
-        suffix = Rule("DOMAIN-SUFFIX", "claude.app")
+    def test_claude_personal_suffixes_use_residential_route_independently_of_global_rules(self):
         changed = self.parsed.copy()
+        personal_suffixes = (Rule("DOMAIN-SUFFIX", "claude.app"), Rule("DOMAIN-SUFFIX", "hcaptcha.com"))
         changed["global"] = [
             Rule("DOMAIN", "preview.livepreview.claude.app"),
-            *(rule for rule in self.parsed["global"] if rule != suffix),
+            Rule("DOMAIN", "a.hcaptcha.com"),
+            *(rule for rule in self.parsed["global"] if rule not in personal_suffixes),
         ]
         rebuilt, _, _ = build.compose(changed, self.manifest, self.personal)
         for entries in (self.entries, rebuilt):
-            self.assertIn((suffix, "Claude", "Claude personal"), entries)
-            self.assertFalse(any(rule == suffix and policy == "Overseas" for rule, policy, _ in entries))
-            for host in ("claude.app", "preview.livepreview.claude.app"):
+            for suffix in personal_suffixes:
+                self.assertIn((suffix, "Claude", "Claude personal"), entries)
+                self.assertFalse(any(rule == suffix and policy == "Overseas" for rule, policy, _ in entries))
+            for host, matched in (("claude.app", "claude.app"),
+                                  ("preview.livepreview.claude.app", "claude.app"),
+                                  ("hcaptcha.com", "hcaptcha.com"),
+                                  ("a.hcaptcha.com", "hcaptcha.com"),
+                                  ("newassets.hcaptcha.com", "hcaptcha.com")):
                 with self.subTest(host=host):
                     self.assertEqual(build.route(entries, host=host),
-                                     ("Claude", "Claude personal", "claude.app"))
-            for host in ("notclaude.app", "claude.app.example.com"):
+                                     ("Claude", "Claude personal", matched))
+            for host in ("notclaude.app", "claude.app.example.com",
+                         "authcaptcha.com", "hcaptcha.com.example.com"):
                 with self.subTest(host=host):
                     self.assertEqual(build.route(entries, host=host)[0], "Overseas")
+
+    def test_openai_personal_suffixes_use_residential_route_and_preserve_claude_priority(self):
+        for domain in ("oaistatsig.com", "workos.com", "workoscdn.com", "authkit.app"):
+            suffix = Rule("DOMAIN-SUFFIX", domain)
+            self.assertIn((suffix, "OpenAI", "OpenAI personal"), self.entries)
+            self.assertFalse(any(rule == suffix and policy == "Overseas" for rule, policy, _ in self.entries))
+            for host in (domain, "api." + domain):
+                with self.subTest(host=host):
+                    self.assertEqual(build.route(self.entries, host=host),
+                                     ("OpenAI", "OpenAI personal", domain))
+            for host in ("not" + domain, domain + ".example.com"):
+                with self.subTest(host=host):
+                    self.assertEqual(build.route(self.entries, host=host)[0], "Overseas")
+            without = [entry for entry in self.entries if entry[0] != suffix]
+            with self.subTest(missing=domain), self.assertRaisesRegex(
+                    Invalid, "Routing constraint failed|Required OpenAI rule missing"):
+                build.constraints(without, self.personal, self.parsed)
 
     def test_claude_new_inbound_range_preserves_its_exact_boundaries(self):
         new_rule = Rule("IP-CIDR", "153.61.224.0/22", ("no-resolve",))
@@ -239,7 +263,10 @@ class PolicyTests(unittest.TestCase):
                      "fbcdn.net", "static.xx.fbcdn.net", "scontent.xx.fbcdn.net",
                      "facebook.net", "connect.facebook.net", "fbsbx.com", "lookaside.fbsbx.com",
                      "cdninstagram.com", "static.cdninstagram.com", "scontent.cdninstagram.com",
-                     "igcdn.com", "media.igcdn.com", "instagr.am", "www.instagr.am"):
+                     "igcdn.com", "media.igcdn.com", "instagr.am", "www.instagr.am",
+                     "threads.net", "www.threads.net", "threads.com", "www.threads.com",
+                     "messenger.com", "www.messenger.com", "fb.com", "www.fb.com",
+                     "fb.me", "m.me", "tfbnw.net", "edge.tfbnw.net"):
             with self.subTest(host=host):
                 self.assertEqual(build.route(self.entries, host=host)[0], "Muse")
         for host in ("whatsapp.com", "workers.dev", "other-app.workers.dev", "notmuse.ai", "muse.ai.example.com",
@@ -252,7 +279,9 @@ class PolicyTests(unittest.TestCase):
                      "notfbcdn.net", "fbcdn.net.example.com", "notfacebook.net",
                      "facebook.net.example.com", "notfbsbx.com", "fbsbx.com.example.com",
                      "notcdninstagram.com", "cdninstagram.com.example.com",
-                     "notigcdn.com", "igcdn.com.example.com", "notinstagr.am", "instagr.am.example.com"):
+                     "notigcdn.com", "igcdn.com.example.com", "notinstagr.am", "instagr.am.example.com",
+                     "facebookthreads.net", "threads.net.example.com", "notthreads.com",
+                     "fbmessenger.com", "notfb.com", "notfb.me", "notm.me", "nottfbnw.net"):
             with self.subTest(host=host):
                 self.assertEqual(build.route(self.entries, host=host)[0], "Overseas")
 
@@ -265,7 +294,8 @@ class PolicyTests(unittest.TestCase):
         parsed["global"].insert(0, Rule("DOMAIN-WILDCARD", "future-*.meta.ai"))
         for domain in ("metaaiusercontent.com", "ecto1usercontent.com", "meta-agents-apps.workers.dev",
                        "meta.com", "facebook.com", "instagram.com", "fbcdn.net", "facebook.net", "fbsbx.com",
-                       "cdninstagram.com", "igcdn.com", "instagr.am"):
+                       "cdninstagram.com", "igcdn.com", "instagr.am", "threads.net", "threads.com",
+                       "messenger.com", "fb.com", "fb.me", "m.me", "tfbnw.net"):
             parsed["global"].insert(0, Rule("DOMAIN", "future." + domain))
         entries, _, _ = build.compose(parsed, self.manifest, self.personal)
         build.constraints(entries, self.personal, parsed)
@@ -274,7 +304,9 @@ class PolicyTests(unittest.TestCase):
                      "future.ecto1usercontent.com", "future.meta-agents-apps.workers.dev",
                      "future.meta.com", "future.facebook.com", "future.instagram.com",
                      "future.fbcdn.net", "future.facebook.net", "future.fbsbx.com",
-                     "future.cdninstagram.com", "future.igcdn.com", "future.instagr.am"):
+                     "future.cdninstagram.com", "future.igcdn.com", "future.instagr.am",
+                     "future.threads.net", "future.threads.com", "future.messenger.com",
+                     "future.fb.com", "future.fb.me", "future.m.me", "future.tfbnw.net"):
             self.assertEqual(build.route(entries, host=host)[0], "Muse")
 
     def test_muse_binding_and_personal_domain_scope_cannot_be_bypassed(self):
@@ -312,10 +344,8 @@ class PolicyTests(unittest.TestCase):
                         build.constraints(entries, self.personal, parsed)
 
     def test_direct_exception_cannot_override_any_approved_muse_domain(self):
-        for domain in ("muse.ai", "metaaivm.com", "meta.ai", "metaaiusercontent.com",
-                       "ecto1usercontent.com", "meta-agents-apps.workers.dev", "meta.com",
-                       "facebook.com", "instagram.com", "fbcdn.net", "facebook.net", "fbsbx.com",
-                       "cdninstagram.com", "igcdn.com", "instagr.am"):
+        for rule in build.MUSE_RULES:
+            domain = rule.value
             with self.subTest(domain=domain):
                 personal = copy.deepcopy(self.personal)
                 personal["direct_routing"]["priority_rules"].append("DOMAIN,api." + domain)
@@ -492,6 +522,14 @@ class PolicyTests(unittest.TestCase):
             with self.subTest(host=host):
                 self.assertEqual(build.route(self.entries, host=host)[0], "DIRECT")
 
+    def test_adblock_functional_false_positive_guards_route_overseas_before_geoip(self):
+        self.assertEqual(build.route(self.entries, host="imasdk.googleapis.com"),
+                         ("Overseas", "base-inline", "imasdk.googleapis.com"))
+        for host in ("branch.io", "app.branch.io"):
+            with self.subTest(host=host):
+                self.assertEqual(build.route(self.entries, host=host),
+                                 ("Overseas", "base-inline", "branch.io"))
+
 
 class BundleTests(unittest.TestCase):
     def setUp(self):
@@ -617,10 +655,8 @@ class BundleTests(unittest.TestCase):
         conf, _ = runner.verify(self.root)
         self.assertIn("DOMAIN,api64.ipify.org,V3 Static Residential", conf)
         self.assertIn("Muse = select,V3 Static Residential,policy-select-name=V3 Static Residential", conf)
-        for domain in ("muse.ai", "metaaivm.com", "meta.ai", "metaaiusercontent.com",
-                       "ecto1usercontent.com", "meta-agents-apps.workers.dev", "meta.com",
-                       "facebook.com", "instagram.com", "fbcdn.net", "facebook.net", "fbsbx.com",
-                       "cdninstagram.com", "igcdn.com", "instagr.am"):
+        for rule in build.MUSE_RULES:
+            domain = rule.value
             self.assertIn(f"DOMAIN-SUFFIX,{domain},Muse", conf)
             self.assertNotIn(f"DOMAIN-SUFFIX,{domain},Overseas", conf)
         self.assertTrue(runner.read(self.root / "checks/latest.json")["publication_enabled"])
@@ -640,10 +676,7 @@ class BundleTests(unittest.TestCase):
         def collector(manifest, raw):
             shutil.copytree(self.root / "snapshot/raw", raw)
             target = raw / "global.txt"
-            domains = ("muse.ai", "metaaivm.com", "meta.ai", "metaaiusercontent.com",
-                       "ecto1usercontent.com", "meta-agents-apps.workers.dev", "meta.com",
-                       "facebook.com", "instagram.com", "fbcdn.net", "facebook.net", "fbsbx.com",
-                       "cdninstagram.com", "igcdn.com", "instagr.am")
+            domains = tuple(r.value for r in build.MUSE_RULES)
             target.write_text(target.read_text() + "".join(
                 "\nHOST,future-service." + domain + ",Global\n" for domain in domains))
             metadata = runner.read(self.root / "snapshot/manifest.json")["upstream"]
@@ -655,10 +688,8 @@ class BundleTests(unittest.TestCase):
             self.assertEqual(runner.update(self.root), 0)
         conf, _ = runner.verify(self.root)
         lines = parse.sections(conf)["Rule"]
-        for domain in ("muse.ai", "metaaivm.com", "meta.ai", "metaaiusercontent.com",
-                       "ecto1usercontent.com", "meta-agents-apps.workers.dev", "meta.com",
-                       "facebook.com", "instagram.com", "fbcdn.net", "facebook.net", "fbsbx.com",
-                       "cdninstagram.com", "igcdn.com", "instagr.am"):
+        for rule in build.MUSE_RULES:
+            domain = rule.value
             with self.subTest(domain=domain):
                 self.assertLess(lines.index(f"DOMAIN-SUFFIX,{domain},Muse"),
                                 lines.index(f"DOMAIN,future-service.{domain},Overseas"))
