@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T11:46:24+00:00",
+  "checked_at": "2026-12-17T05:46:59+00:00",
   "files": {
     "adblock/base/policy/counts.json": "1cdc7b0ecf3145f26d187996de035a42db16739a0cc6fbfdbc3f2e0d4ca5cb51",
     "adblock/base/policy/personal.json": "484d5fa8c62048f519ed8bb4a0c60cc3278adad65878170dbd64515ee9e378cc",
@@ -9,14 +9,14 @@
     "adblock/base/snapshot/inputs/counts.json": "1cdc7b0ecf3145f26d187996de035a42db16739a0cc6fbfdbc3f2e0d4ca5cb51",
     "adblock/base/snapshot/inputs/personal.json": "484d5fa8c62048f519ed8bb4a0c60cc3278adad65878170dbd64515ee9e378cc",
     "adblock/base/snapshot/inputs/sources.json": "1ce92377605a65e33da0c9215acf16d7a5407e4c6432f20dea4e03aa694508c2",
-    "adblock/base/snapshot/manifest.json": "fde1ef6c15af7a91c3bdeb3c6645b5244702e66c3c187e4b461b89e78ba288e7",
+    "adblock/base/snapshot/manifest.json": "f2d4927df30b9976febd1de02a52be3bea5fb1e867f84e10120dede0c81c7e70",
     "adblock/base/snapshot/raw/amazon.txt": "83e604479e651e17734e965425969d475732463e3d3c942f22afa159532f27d4",
     "adblock/base/snapshot/raw/apple.txt": "966cb314803464ea516243104ed97aaa695d44da71f46b4c72bf8a14e7c67931",
     "adblock/base/snapshot/raw/baidu.txt": "ac49361bba37ccd12f46dff78885ef07218d9dc9deb254d71d1c0431a7eb921a",
     "adblock/base/snapshot/raw/base.txt": "72883ca12e7b68a291e08ff5aa45146252a2f87398bc2171571d71ae34125f5e",
     "adblock/base/snapshot/raw/bilibili.txt": "9b22a7bdf97792346bf480771841b6cd1097ec7ad034b34528c14f3798107854",
     "adblock/base/snapshot/raw/china.txt": "d1db36ac45b3615ee989cc2294e49559cf7d2c7e9826b00d716bc2cb436c09e1",
-    "adblock/base/snapshot/raw/claude-ips.txt": "2eb8ec500049c170ef561289353877a36385428252f1abe175a2bca422e38f77",
+    "adblock/base/snapshot/raw/claude-ips.txt": "1240d7c87f171f81eb61db06fd6ad004b40f75f422177d0ad336515a6f7a65f3",
     "adblock/base/snapshot/raw/claude-page.txt": "f1e776c7765e2c3532e223443b9d3fe9447755effd411da1bb39f03cbc685beb",
     "adblock/base/snapshot/raw/disney.txt": "65ededc7b608e440f3d918f6e95b19ca52460c8fe368dbd9e840b4bc8669f753",
     "adblock/base/snapshot/raw/douban.txt": "49b368896f4e38f4a31ac911b8e13fee923575884afe0d27a3cb1a0735551742",
@@ -45,32 +45,32 @@
     "adblock/base/snapshot/raw/xiaohongshu.txt": "9fb20e80dc0962cfdf410ffbd72d6bf2a6a0ac0d930951880f98164ff229e8ff",
     "adblock/base/snapshot/raw/youtube.txt": "f764cd91a779982225b3553ece8033c86a6545f4990f5fefd356805de962aee9",
     "adblock/base/snapshot/raw/zhihu.txt": "450c53b3762b1aa2f63631f8d07c7237338c8c691aeb475ed07583cfea9d5e33",
-    "adblock/base/version.json": "30b76dbd8fdd2fbce2f41eaaa3bae048a576a9f14413bb8f4099b35e2c1bef29",
+    "adblock/base/version.json": "374f85b5b2b262039273f10751630e4c02f93e4cc0cf2bf950892a78172921c4",
     "adblock/inputs/policy.json": "5700255a17a9a664df92c8e60e3894967ab9047fd17e135badaf42881bfee74b",
     "adblock/raw/anti-ad-license.txt": "e38459549a64f11ecf1477053768ef89eb2939a9aa5573f51a31461086357a34",
-    "adblock/raw/anti-ad.txt": "327e946fbfc935fd44f10ae30cd023e965ee93f881ce4a80d41d8707873e680e",
-    "adblock/report.json": "b21fc3bc841ec1d66a7c986ab651ceb9ab89fd844a3694fbc09b410b0d2fe533",
-    "policy/adblock.json": "5700255a17a9a664df92c8e60e3894967ab9047fd17e135badaf42881bfee74b",
-    "rillmoss-ad.conf": "38abf32726a9d8451f1ab140a58c34e1191cb9a5506cdb12078c5826ed5a3612"
+    "adblock/raw/anti-ad.txt": "ce756a89cf5e521133c9b1e94a248e3d2debb385041c0ebb4ad4ea6048b8ba4c",
+    "adblock/report.json": "c821fa4d87e0e5ecb317ac0f82653a975c83ae977207358609386867b9447bb4",
+    "policy/adblock.json": "32e62bfcd132f038eeb663b104a92d090c7891002068cf84415ae6617d8d16f6",
+    "rillmoss-ad.conf": "26a6bf52e1508b3622182b90b2e9774bea53f7b243c96e76831050e86aaebc2d"
   },
   "schema": 1,
-  "snapshot_id": "941fb603c6a5de1badf3a9e51ec1a0caf799fdcb645a3c6c402be2835b4cd499",
+  "snapshot_id": "c976a53b0b4ace3c044aa4c498e62c7d9f887769b5a2c725f01e9512194be595",
   "upstream": {
     "pins": {
-      "privacy-protection-tools/anti-ad": "b7646d3bc37edc2dde7126bd641bbc048c569bdc"
+      "privacy-protection-tools/anti-ad": "b351862e46929a1e72549b94460ab46b752d7abf"
     },
     "sources": {
       "anti-ad": {
-        "bytes": 3377090,
-        "commit": "b7646d3bc37edc2dde7126bd641bbc048c569bdc",
-        "sha256": "327e946fbfc935fd44f10ae30cd023e965ee93f881ce4a80d41d8707873e680e",
-        "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/b7646d3bc37edc2dde7126bd641bbc048c569bdc/anti-ad-surge.txt"
+        "bytes": 3403381,
+        "commit": "b351862e46929a1e72549b94460ab46b752d7abf",
+        "sha256": "ce756a89cf5e521133c9b1e94a248e3d2debb385041c0ebb4ad4ea6048b8ba4c",
+        "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/b351862e46929a1e72549b94460ab46b752d7abf/anti-ad-surge.txt"
       },
       "anti-ad-license": {
         "bytes": 1068,
-        "commit": "b7646d3bc37edc2dde7126bd641bbc048c569bdc",
+        "commit": "b351862e46929a1e72549b94460ab46b752d7abf",
         "sha256": "e38459549a64f11ecf1477053768ef89eb2939a9aa5573f51a31461086357a34",
-        "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/b7646d3bc37edc2dde7126bd641bbc048c569bdc/LICENSE"
+        "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/b351862e46929a1e72549b94460ab46b752d7abf/LICENSE"
       }
     }
   }

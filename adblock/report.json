@@ -1,5 +1,5 @@
 {
-  "added_rule_count": 99089,
+  "added_rule_count": 99897,
   "base_conf_sha256": "c061123a1eddea29b1c6c3384fc27d29986ab2af15387e4fe8cb137e67946172",
   "base_rules_version": "41d22bedcc76a461d318c277bfb16550356096410da250c806dad9d7b02f9b98",
   "checked_existing_hosts": 80872,
@@ -3826,6 +3826,11 @@
     {
       "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
       "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,mobantong.oss-cn-hangzhou.aliyuncs.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
+      "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,nlmrjnew.oss-cn-shanghai.aliyuncs.com,REJECT"
     },
     {
@@ -3922,11 +3927,6 @@
       "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
       "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,gaode11223.oss-ap-southeast-7.aliyuncs.com,REJECT"
-    },
-    {
-      "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
-      "reason": "existing direct domain scope",
-      "rule": "DOMAIN-SUFFIX,imagefiles-backup.oss-ap-southeast-7.aliyuncs.com,REJECT"
     },
     {
       "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
@@ -14029,16 +14029,6 @@
     {
       "matched": "DOMAIN-SUFFIX,taobao.com,DIRECT",
       "reason": "existing direct domain scope",
-      "rule": "DOMAIN-SUFFIX,click.mz.simba.taobao.com,REJECT"
-    },
-    {
-      "matched": "DOMAIN-SUFFIX,taobao.com,DIRECT",
-      "reason": "existing direct domain scope",
-      "rule": "DOMAIN-SUFFIX,click.tz.simba.taobao.com,REJECT"
-    },
-    {
-      "matched": "DOMAIN-SUFFIX,taobao.com,DIRECT",
-      "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,dsp.simba.taobao.com,REJECT"
     },
     {
@@ -14065,11 +14055,6 @@
       "matched": "DOMAIN-SUFFIX,taobao.com,DIRECT",
       "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,m.simba.taobao.com,REJECT"
-    },
-    {
-      "matched": "DOMAIN-SUFFIX,taobao.com,DIRECT",
-      "reason": "existing direct domain scope",
-      "rule": "DOMAIN-SUFFIX,mclick.simba.taobao.com,REJECT"
     },
     {
       "matched": "DOMAIN-SUFFIX,taobao.com,DIRECT",
@@ -14835,11 +14820,6 @@
       "matched": "DOMAIN-SUFFIX,volces.com,DIRECT",
       "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,mssdk.volces.com,REJECT"
-    },
-    {
-      "matched": "DOMAIN-SUFFIX,volces.com,DIRECT",
-      "reason": "existing direct domain scope",
-      "rule": "DOMAIN-SUFFIX,dleoxp.tos-cn-beijing.volces.com,REJECT"
     },
     {
       "matched": "DOMAIN-SUFFIX,volces.com,DIRECT",
@@ -16577,7 +16557,7 @@
       "rule": "DOMAIN-SUFFIX,mf02.zybang.com,REJECT"
     }
   ],
-  "excluded_rule_count": 2832,
+  "excluded_rule_count": 2828,
   "insertion_after_base_rules": 162,
   "policy_counts": {
     "Claude": 24,
@@ -16585,11 +16565,11 @@
     "Muse": 22,
     "OpenAI": 29,
     "Overseas": 36296,
-    "REJECT": 99090,
+    "REJECT": 99898,
     "V3 Static Residential": 1
   },
-  "rule_count": 141682,
-  "rules_version": "7750ad226089ebfdb990bc20344d0450b89e6eeb816de6f7e10d0e2ba04c1cbb",
+  "rule_count": 142490,
+  "rules_version": "9da951836dbdcebd3258d305904ce1a1da3f71cdb1af2ced516400f4617ed16f",
   "schema": 1,
-  "source_rule_count": 101921
+  "source_rule_count": 102725
 }
