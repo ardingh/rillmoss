@@ -1,5 +1,5 @@
 {
-  "added_rule_count": 100760,
+  "added_rule_count": 101736,
   "base_conf_sha256": "c061123a1eddea29b1c6c3384fc27d29986ab2af15387e4fe8cb137e67946172",
   "base_rules_version": "41d22bedcc76a461d318c277bfb16550356096410da250c806dad9d7b02f9b98",
   "checked_existing_hosts": 80872,
@@ -3871,11 +3871,6 @@
     {
       "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
       "reason": "existing direct domain scope",
-      "rule": "DOMAIN-SUFFIX,26usdm.oss-cn-beijing.aliyuncs.com,REJECT"
-    },
-    {
-      "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
-      "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,adash.man.aliyuncs.com,REJECT"
     },
     {
@@ -3911,6 +3906,11 @@
     {
       "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
       "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,easy-chat-168.oss-cn-hongkong.aliyuncs.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
+      "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,fs-uc-nearme-com-cn.oss-cn-hangzhou.aliyuncs.com,REJECT"
     },
     {
@@ -3922,6 +3922,11 @@
       "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
       "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,jiayi1.oss-cn-shanghai.aliyuncs.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
+      "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,jietu212.oss-cn-hongkong.aliyuncs.com,REJECT"
     },
     {
       "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
@@ -3942,11 +3947,6 @@
       "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
       "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,mobaders.oss-cn-beijing.aliyuncs.com,REJECT"
-    },
-    {
-      "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
-      "reason": "existing direct domain scope",
-      "rule": "DOMAIN-SUFFIX,pleasecloud.oss-ap-southeast-7.aliyuncs.com,REJECT"
     },
     {
       "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
@@ -16650,11 +16650,11 @@
     "Muse": 22,
     "OpenAI": 29,
     "Overseas": 36296,
-    "REJECT": 100761,
+    "REJECT": 101737,
     "V3 Static Residential": 1
   },
-  "rule_count": 143353,
-  "rules_version": "8c24acb9d273a95a2b55c6bda6fe4fd738af625ea5ba3f6a56fac3394a0481e7",
+  "rule_count": 144329,
+  "rules_version": "daf29ae14bbb25beaf9435b1d25bd7e01b985c4df2b69727f9eb85651b1ccf95",
   "schema": 1,
-  "source_rule_count": 103605
+  "source_rule_count": 104581
 }
