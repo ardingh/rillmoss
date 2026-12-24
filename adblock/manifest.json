@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T05:54:43+00:00",
+  "checked_at": "2026-12-24T06:03:01+00:00",
   "files": {
     "adblock/base/policy/counts.json": "1cdc7b0ecf3145f26d187996de035a42db16739a0cc6fbfdbc3f2e0d4ca5cb51",
     "adblock/base/policy/personal.json": "484d5fa8c62048f519ed8bb4a0c60cc3278adad65878170dbd64515ee9e378cc",
@@ -9,14 +9,14 @@
     "adblock/base/snapshot/inputs/counts.json": "1cdc7b0ecf3145f26d187996de035a42db16739a0cc6fbfdbc3f2e0d4ca5cb51",
     "adblock/base/snapshot/inputs/personal.json": "484d5fa8c62048f519ed8bb4a0c60cc3278adad65878170dbd64515ee9e378cc",
     "adblock/base/snapshot/inputs/sources.json": "1ce92377605a65e33da0c9215acf16d7a5407e4c6432f20dea4e03aa694508c2",
-    "adblock/base/snapshot/manifest.json": "4d27a1b51094f6a3adf3eb9d35fb0262ca18ceb08f9ed8862cab4500a15fbba7",
+    "adblock/base/snapshot/manifest.json": "efd7b5210791fdac6918f8a957478a09b18e0229f89dc78b56a23d59486a9aa2",
     "adblock/base/snapshot/raw/amazon.txt": "83e604479e651e17734e965425969d475732463e3d3c942f22afa159532f27d4",
     "adblock/base/snapshot/raw/apple.txt": "966cb314803464ea516243104ed97aaa695d44da71f46b4c72bf8a14e7c67931",
     "adblock/base/snapshot/raw/baidu.txt": "ac49361bba37ccd12f46dff78885ef07218d9dc9deb254d71d1c0431a7eb921a",
     "adblock/base/snapshot/raw/base.txt": "72883ca12e7b68a291e08ff5aa45146252a2f87398bc2171571d71ae34125f5e",
     "adblock/base/snapshot/raw/bilibili.txt": "9b22a7bdf97792346bf480771841b6cd1097ec7ad034b34528c14f3798107854",
     "adblock/base/snapshot/raw/china.txt": "d1db36ac45b3615ee989cc2294e49559cf7d2c7e9826b00d716bc2cb436c09e1",
-    "adblock/base/snapshot/raw/claude-ips.txt": "e7ad8a75a60a1ab8c52d22fd64164ab973befbce8d6cfcf394e1d29e7d08587d",
+    "adblock/base/snapshot/raw/claude-ips.txt": "7c2962ff4f94b140cee8735e04ee18fd21a8f7b66b49903c3ab7ac10432f32aa",
     "adblock/base/snapshot/raw/claude-page.txt": "f1e776c7765e2c3532e223443b9d3fe9447755effd411da1bb39f03cbc685beb",
     "adblock/base/snapshot/raw/disney.txt": "65ededc7b608e440f3d918f6e95b19ca52460c8fe368dbd9e840b4bc8669f753",
     "adblock/base/snapshot/raw/douban.txt": "49b368896f4e38f4a31ac911b8e13fee923575884afe0d27a3cb1a0735551742",
@@ -45,8 +45,8 @@
     "adblock/base/snapshot/raw/xiaohongshu.txt": "9fb20e80dc0962cfdf410ffbd72d6bf2a6a0ac0d930951880f98164ff229e8ff",
     "adblock/base/snapshot/raw/youtube.txt": "f764cd91a779982225b3553ece8033c86a6545f4990f5fefd356805de962aee9",
     "adblock/base/snapshot/raw/zhihu.txt": "450c53b3762b1aa2f63631f8d07c7237338c8c691aeb475ed07583cfea9d5e33",
-    "adblock/base/version.json": "6cb86bb097fd680f380f924fd2d1c289b1ec13d4a0d87669e4bdb278c0ba15a8",
-    "adblock/inputs/policy.json": "186357f77fa06f6099551d3b6c0c509479b4ed49b806d2b42e9bf3e9db2fb13a",
+    "adblock/base/version.json": "38d62d68b76e2f6534b411809b0e491452626f314f443581433dabf3428be17b",
+    "adblock/inputs/policy.json": "464fe5f12e2eec902cc781dc4d81cdba1cf43040b016972b90ac96b6b19e4e82",
     "adblock/raw/anti-ad-license.txt": "e38459549a64f11ecf1477053768ef89eb2939a9aa5573f51a31461086357a34",
     "adblock/raw/anti-ad.txt": "fd3daf0b73296b0ca42af90993b5eea452cdb80a3912daa000b72fd04ea58e2b",
     "adblock/report.json": "66ee65e4eb9006a3f47adb6a7c33d9136f93fd96e75d4fe27bdf1746fcf0bd14",
@@ -54,7 +54,7 @@
     "rillmoss-ad.conf": "ff981cce157bcc99f4832523ce42fbbb4a2b3412da91a01fc1290df5d561b52a"
   },
   "schema": 1,
-  "snapshot_id": "09971e470c534d82b7304837ecc765086dac3e3660727fae288ebf13cbff04d2",
+  "snapshot_id": "67930f660bddfeb3504ee5d85655acb82dedd005a338d7f7b9c85b72a596abe2",
   "upstream": {
     "pins": {
       "privacy-protection-tools/anti-ad": "568fffbc73977d66a78767d534364bc83240f569"
