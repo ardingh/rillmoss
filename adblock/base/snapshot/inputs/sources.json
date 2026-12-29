@@ -138,6 +138,12 @@
       "source": "global"
     },
     {
+      "rule": "DOMAIN-SUFFIX,blogjava.net,Overseas"
+    },
+    {
+      "rule": "DOMAIN-SUFFIX,java.com,Overseas"
+    },
+    {
       "policy": "DIRECT",
       "source": "china"
     },
@@ -157,6 +163,17 @@
     "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Epic/Epic.list",
     "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Steam/Steam.list"
   ],
+  "excluded_rules": {
+    "china": [
+      "DOMAIN-SUFFIX,ms"
+    ],
+    "global": [
+      "DOMAIN-KEYWORD,jav"
+    ],
+    "sina": [
+      "DOMAIN-KEYWORD,weibo"
+    ]
+  },
   "schema": 1,
   "sources": [
     {

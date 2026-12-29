@@ -26,6 +26,8 @@ DATA = ("DOMAIN-SUFFIX,ads.rillmoss-ad-test.net\n"
 
 def policy():
     return dict(schema=1, sources=copy.deepcopy(adblock.SOURCES), update_url=adblock.UPDATE_URL,
+                protected_routes=["DOMAIN-SUFFIX,branch.io", "DOMAIN,imasdk.googleapis.com",
+                                  "DOMAIN,antigravity-unleash.goog"],
                 reviewed_count=len(DATA.splitlines()), routing_priority="existing_routes_first")
 
 
@@ -151,6 +153,14 @@ class AdvertisingTests(unittest.TestCase):
                         b"DOMAIN-SUFFIX,cdn.workos.com\n"
                         b"DOMAIN-SUFFIX,telemetry.threads.net\n"
                         b"DOMAIN-SUFFIX,imasdk.googleapis.com\n"
+                        b"DOMAIN-SUFFIX,ads.imasdk.googleapis.com\n"
+                        b"DOMAIN-SUFFIX,app.branch.io\n"
+                        b"DOMAIN-SUFFIX,deep.app.branch.io\n"
+                        b"DOMAIN-SUFFIX,notbranch.io\n"
+                        b"DOMAIN-SUFFIX,clarity.ms\n"
+                        b"DOMAIN-SUFFIX,pages-stats.rbl.ms\n"
+                        b"DOMAIN-SUFFIX,res.rbl.ms\n"
+                        b"DOMAIN-SUFFIX,url.ms\n"
                         b"DOMAIN-SUFFIX,crashlyticsreports-pa.googleapis.com\n"
                         b"DOMAIN-SUFFIX,branch.io\n")
         changed_policy = dict(policy(), reviewed_count=len(extra.splitlines()))
@@ -169,11 +179,19 @@ class AdvertisingTests(unittest.TestCase):
         self.assertEqual(routes.match("imasdk.googleapis.com")[1], "Overseas")
         self.assertEqual(routes.match("branch.io")[1], "Overseas")
         self.assertEqual(routes.match("app.branch.io")[1], "Overseas")
+        self.assertEqual(routes.match("deep.app.branch.io")[1], "Overseas")
+        for host in ("ads.imasdk.googleapis.com", "notbranch.io", "clarity.ms", "pages-stats.rbl.ms",
+                     "res.rbl.ms", "url.ms"):
+            self.assertEqual(routes.match(host)[1], "REJECT", host)
         self.assertEqual(routes.match("crashlyticsreports-pa.googleapis.com")[1], "REJECT")
         excluded = {row["rule"]: row["reason"] for row in report["excluded"]}
         self.assertEqual(excluded["DOMAIN-SUFFIX,a.hcaptcha.com,REJECT"], "existing protected domain scope")
         self.assertEqual(excluded["DOMAIN-SUFFIX,imasdk.googleapis.com,REJECT"], "existing routing target")
         self.assertEqual(excluded["DOMAIN-SUFFIX,branch.io,REJECT"], "existing routing target")
+        self.assertEqual(excluded["DOMAIN-SUFFIX,app.branch.io,REJECT"], "protected functional scope")
+        for bad in ([], ["DOMAIN-SUFFIX,googleapis.com"]):
+            with self.assertRaises(Invalid):
+                adblock.validate_policy(dict(policy(), protected_routes=bad))
 
     def test_unsafe_formats_count_anomalies_and_policy_changes_are_rejected(self):
         for text in (b"DOMAIN-KEYWORD,openx", b"DOMAIN-SUFFIX,com", b"DOMAIN-SUFFIX,*.example.net",
@@ -237,6 +255,8 @@ class AdvertisingTests(unittest.TestCase):
         check = runner.read(self.root / "checks/latest.json")
         self.assertEqual(check["status"], "passed")
         self.assertTrue(check["adblock"]["bundle_applied"])
+        self.assertEqual(check["route_changes"]["new_conflicts"], [])
+        self.assertEqual(check["adblock"]["route_changes"]["changes"], [])
         self.assertIsNone(runner.read(self.root / "policy/release.json")["acceptance"])
 
     def test_ad_failure_keeps_previous_complete_ad_but_updates_base(self):

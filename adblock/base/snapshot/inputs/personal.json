@@ -443,9 +443,9 @@
       },
       {
         "actual": "Overseas",
-        "matched": "DOMAIN-KEYWORD,jav,Overseas",
-        "origin": "global",
-        "reason": "保留已发布的海外服务分类；此精确冲突固定登记，后续变化须审阅。",
+        "matched": "DOMAIN-SUFFIX,blogjava.net,Overseas",
+        "origin": "base-inline",
+        "reason": "保留这项已确认的海外出口，使用指定后缀代替 jav 关键词。",
         "rule": "DOMAIN-SUFFIX,blogjava.net,DIRECT",
         "source": "china"
       },
@@ -491,9 +491,9 @@
       },
       {
         "actual": "Overseas",
-        "matched": "DOMAIN-KEYWORD,jav,Overseas",
-        "origin": "global",
-        "reason": "保留已发布的海外服务分类；此精确冲突固定登记，后续变化须审阅。",
+        "matched": "DOMAIN-SUFFIX,java.com,Overseas",
+        "origin": "base-inline",
+        "reason": "保留这项已确认的海外出口，使用指定后缀代替 jav 关键词。",
         "rule": "DOMAIN-SUFFIX,java.com,DIRECT",
         "source": "china"
       },
@@ -1051,198 +1051,6 @@
       },
       {
         "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,1drv.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,aka.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,appcenter.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,aria.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,ch9.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,dictate.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,gfx.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,google.ms,Overseas",
-        "origin": "google",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,hummingbird.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,jwt.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,mstea.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,nico.ms,Overseas",
-        "origin": "global",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,ntp.nat.ms,Overseas",
-        "origin": "global",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,nyti.ms,Overseas",
-        "origin": "global",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,onestore.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,outlookgroups.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,rsg.ms,Overseas",
-        "origin": "global",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,sfx.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,sm.ms,Overseas",
-        "origin": "global",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,staffhub.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,svc.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,techhub.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,visa.com.ms,Overseas",
-        "origin": "global",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,wbd.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
         "matched": "DOMAIN-SUFFIX,ap-bangkok.myqcloud.com,Overseas",
         "origin": "global",
         "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
@@ -1716,6 +1524,38 @@
     "DOMAIN-SUFFIX,openaiapi-site.azureedge.net",
     "DOMAIN-SUFFIX,sentry.io",
     "DOMAIN-SUFFIX,stripe.com"
+  ],
+  "overseas_targets": [
+    "1drv.ms",
+    "aka.ms",
+    "appcenter.ms",
+    "aria.ms",
+    "blogjava.net",
+    "ch9.ms",
+    "dictate.ms",
+    "freechinaweibo.com",
+    "freeweibo.com",
+    "gfx.ms",
+    "google.ms",
+    "hummingbird.ms",
+    "java.com",
+    "jwt.ms",
+    "mstea.ms",
+    "nico.ms",
+    "ntp.nat.ms",
+    "nyti.ms",
+    "onestore.ms",
+    "outlookgroups.ms",
+    "rsg.ms",
+    "sfx.ms",
+    "sm.ms",
+    "staffhub.ms",
+    "svc.ms",
+    "techhub.ms",
+    "visa.com.ms",
+    "wbd.ms",
+    "weiboleak.com",
+    "whatsonweibo.com"
   ],
   "required_ai_targets": [
     "anthropic-com.ghost.io",

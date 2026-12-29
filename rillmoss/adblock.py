@@ -22,7 +22,9 @@ SOURCES = [
 
 
 def validate_policy(policy):
-    if (set(policy) != {"schema", "sources", "update_url", "reviewed_count", "routing_priority"}
+    if (set(policy) != {"schema", "sources", "update_url", "reviewed_count", "routing_priority", "protected_routes"}
+            or policy["protected_routes"] != ["DOMAIN-SUFFIX,branch.io", "DOMAIN,imasdk.googleapis.com",
+                                               "DOMAIN,antigravity-unleash.goog"]
             or policy["schema"] != 1 or policy["sources"] != SOURCES
             or policy["update_url"] != UPDATE_URL
             or policy["routing_priority"] != "existing_routes_first"
@@ -65,6 +67,11 @@ def derive(base, data, policy, license_data):
         raise Invalid("Cannot locate a safe advertising insertion after all residential routes")
 
     routes = guard.DomainRoutes(entries)
+    functional = [parse.rule(text) for text in policy["protected_routes"]]
+    for r in functional:
+        if routes.match(r.value) != (r, "Overseas", "base-inline"):
+            raise Invalid(f"Functional route missing or shadowed: {r.value}")
+    functional_routes = guard.DomainRoutes([(r, "Overseas", "base-inline") for r in functional])
     direct_rules = [parse.rule(text) for text in personal["direct_routing"]["priority_rules"]]
     direct_rules += [Rule("DOMAIN-SUFFIX", host)
                      for hosts in personal["direct_routing"]["domestic_targets"].values() for host in hosts]
@@ -104,6 +111,12 @@ def derive(base, data, policy, license_data):
         if r.value in protected:
             excluded.append(dict(rule=r.render("REJECT"), reason="existing routing target",
                                  target=protected[r.value]))
+            continue
+        # Existing targets above cover the host and its parents. Only an
+        # approved suffix additionally protects arbitrary new children.
+        if match := functional_routes.match(r.value):
+            excluded.append(dict(rule=r.render("REJECT"), reason="protected functional scope",
+                                 matched=match[0].render(match[1])))
             continue
         direct = next((winner for host in guard.domain_probes(r)
                        if (winner := direct_routes.match(host))), None)

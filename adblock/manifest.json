@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-29T07:03:08+00:00",
+  "checked_at": "2026-12-29T08:18:12+00:00",
   "files": {
     "adblock/base/policy/counts.json": "1cdc7b0ecf3145f26d187996de035a42db16739a0cc6fbfdbc3f2e0d4ca5cb51",
-    "adblock/base/policy/personal.json": "484d5fa8c62048f519ed8bb4a0c60cc3278adad65878170dbd64515ee9e378cc",
-    "adblock/base/policy/sources.json": "9da8bece0628c62abfaff7e7e530422231e9a1f0dc26d8da34b8d5d236214c1c",
-    "adblock/base/reports/build.json": "f4e2e9a80ea27c6fcf72adc66b14deb606fc493d8e1be1e04cc1aa470ce6d6c0",
-    "adblock/base/rillmoss.conf": "c061123a1eddea29b1c6c3384fc27d29986ab2af15387e4fe8cb137e67946172",
+    "adblock/base/policy/personal.json": "094e8b335d93a6bc75fc251f8165ce4cc575621a69553526e3166a50bb1ae72a",
+    "adblock/base/policy/sources.json": "19d980b1afa5cd9dcc4036abbbbb608e4e950e993bd2743f7e9be9f9011f20d7",
+    "adblock/base/reports/build.json": "2a1107a3de3db1891a9d601cb47385c95ebaa4abf0cb4a0fb5363f247d27d825",
+    "adblock/base/rillmoss.conf": "1d3311629bd7c81bf1125ae5d53bd7bcca286fe39d42f57f3598760c7878f0f0",
     "adblock/base/snapshot/inputs/counts.json": "1cdc7b0ecf3145f26d187996de035a42db16739a0cc6fbfdbc3f2e0d4ca5cb51",
-    "adblock/base/snapshot/inputs/personal.json": "484d5fa8c62048f519ed8bb4a0c60cc3278adad65878170dbd64515ee9e378cc",
-    "adblock/base/snapshot/inputs/sources.json": "1ce92377605a65e33da0c9215acf16d7a5407e4c6432f20dea4e03aa694508c2",
-    "adblock/base/snapshot/manifest.json": "fe70b8d03c3312a8bbb029c368f1266caef896652b99ba966e9b106ad0796a6f",
+    "adblock/base/snapshot/inputs/personal.json": "094e8b335d93a6bc75fc251f8165ce4cc575621a69553526e3166a50bb1ae72a",
+    "adblock/base/snapshot/inputs/sources.json": "1b8e75102e8ff86f432e709a8aa4489a81d1cb9a8db14263f556fa66dd002dde",
+    "adblock/base/snapshot/manifest.json": "a8d2cc26ff8427a27e4c6d71c5d3ea38a7477e20e3c944b452f1fd307f76c8ec",
     "adblock/base/snapshot/raw/amazon.txt": "83e604479e651e17734e965425969d475732463e3d3c942f22afa159532f27d4",
     "adblock/base/snapshot/raw/apple.txt": "966cb314803464ea516243104ed97aaa695d44da71f46b4c72bf8a14e7c67931",
     "adblock/base/snapshot/raw/baidu.txt": "ac49361bba37ccd12f46dff78885ef07218d9dc9deb254d71d1c0431a7eb921a",
@@ -45,16 +45,16 @@
     "adblock/base/snapshot/raw/xiaohongshu.txt": "9fb20e80dc0962cfdf410ffbd72d6bf2a6a0ac0d930951880f98164ff229e8ff",
     "adblock/base/snapshot/raw/youtube.txt": "f764cd91a779982225b3553ece8033c86a6545f4990f5fefd356805de962aee9",
     "adblock/base/snapshot/raw/zhihu.txt": "450c53b3762b1aa2f63631f8d07c7237338c8c691aeb475ed07583cfea9d5e33",
-    "adblock/base/version.json": "7bc06635e2eaa85ee03315f5a5c7b180d5f6b72c9e3ee6543dbdcff961c6e51f",
-    "adblock/inputs/policy.json": "7dafcf6b3223a39451efc2c597b5a23f00fa95c5d07244f8d74a3e663f98bda7",
+    "adblock/base/version.json": "f9b6d381a3a690145aa33283b154746c965641f832b0bcf5538c97e684a2ac9a",
+    "adblock/inputs/policy.json": "e4cd19e8bc5f2d2e4f40651cfbfc18c932783addace6908a8efd8dbc7917f60d",
     "adblock/raw/anti-ad-license.txt": "e38459549a64f11ecf1477053768ef89eb2939a9aa5573f51a31461086357a34",
     "adblock/raw/anti-ad.txt": "3f748cd5d5369b71935c511d0f2f083fa3600c0768d3363f5112367b908e277b",
-    "adblock/report.json": "900ed1663f127aa866a78d385f4b21fd6eadf61d003350e6e70d3ef10fc12ed3",
-    "policy/adblock.json": "1c96955839ccda9cbbf12e0ed9cff20023bc51e924986760b6847b538ade9378",
-    "rillmoss-ad.conf": "faa5f0ec644078ac381d94ba9b5855522e85be8b1011cfb899dd455d128191d6"
+    "adblock/report.json": "6680142f5704a368e09dcb5a0df91fab5a398141784e62c78971bf3c7eab2ca5",
+    "policy/adblock.json": "e4cd19e8bc5f2d2e4f40651cfbfc18c932783addace6908a8efd8dbc7917f60d",
+    "rillmoss-ad.conf": "5fb21d91ee61a46130e3065f6bfd4dae1125e734829b891c3d16fcb274728462"
   },
   "schema": 1,
-  "snapshot_id": "ed43f49a5f559fcace8afdd9504314ae00e5d64078cde6b6a1f6e83f76af21ad",
+  "snapshot_id": "7dc594d68d282f66a456863a92d3c5532a9c48eb214f210a28084c258fb1bade",
   "upstream": {
     "pins": {
       "privacy-protection-tools/anti-ad": "035a8c1756a96248cfe7ea664260891299fe802e"

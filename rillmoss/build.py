@@ -41,8 +41,13 @@ def canonical(data):
     return (json.dumps(data, ensure_ascii=False, sort_keys=True, indent=2) + "\n").encode()
 
 
-def parse_sources(raw, manifest, personal):
+def parse_sources(raw, manifest, personal, *, excluded=None):
     parsed, counts = {}, {}
+    exclusions = manifest["excluded_rules"]
+    ordinary = {row["source"] for row in manifest["base_order"]
+                if row.get("policy") in {"Overseas", "DIRECT"} and "source" in row}
+    if not exclusions.keys() <= ordinary:
+        raise Invalid("Exclusions must name ordinary routing sources")
     for source in manifest["sources"]:
         sid, fmt = source["id"], source["format"]
         text = parse.decode((raw / (sid + ".txt")).read_bytes())
@@ -69,6 +74,16 @@ def parse_sources(raw, manifest, personal):
                 raise Invalid("Unknown source format")
         except Invalid as e:
             raise Invalid(f"{sid}: {e}") from e
+        # Retain the raw count for anomaly checks. All consumers (including
+        # direct-scope protection in the ad variant) see the same effective list.
+        if sid in exclusions:
+            omit = {parse.rule(text) for text in exclusions[sid]}
+            if fmt != "rules" or any(r.kind not in {"DOMAIN-KEYWORD", "DOMAIN-SUFFIX"} for r in omit):
+                raise Invalid("Invalid domain exclusion")
+            if excluded is not None:
+                excluded.extend(dict(source=sid, rule=f"{r.kind},{r.value}", reason="reviewed exclusion")
+                                for r in result if r in omit)
+            result = [r for r in result if r not in omit]
         parsed[sid], counts[sid] = result, count
     return parsed, counts
 
@@ -189,6 +204,11 @@ def route(entries, host=None, address=None):
 
 
 def constraints(entries, personal, parsed):
+    forbidden = {Rule("DOMAIN-KEYWORD", "weibo"), Rule("DOMAIN-KEYWORD", "jav"),
+                 Rule("DOMAIN-SUFFIX", "ms")}
+    for r, policy, origin in entries:
+        if r in forbidden:
+            raise Invalid(f"Excluded rule reintroduced by {origin}: {r.render(policy)}")
     if personal["groups"] != GROUPS or personal["update_url"] != UPDATE_URL:
         raise Invalid("Exact group binding or update URL violated")
     if personal["tonghuashun"] != THS:
@@ -252,6 +272,14 @@ def constraints(entries, personal, parsed):
     # Upstream may introduce a specific Muse endpoint outside the fixed probes.
     # It must still reach Muse; stop adoption rather than change an AI priority.
     domain_routes = guard.DomainRoutes(entries)
+    # A missing explicit route must not pass merely because FINAL is Overseas.
+    for domain in personal["overseas_targets"]:
+        for host in guard.domain_probes(Rule("DOMAIN-SUFFIX", domain)):
+            winner = domain_routes.match(host)
+            if not winner or winner[1] != "Overseas":
+                raise Invalid(f"Required Overseas domain lost its route: {host}")
+            results.append(dict(target=host, expected="Overseas", actual=winner[1],
+                                source=winner[2], matched=winner[0].value))
     checked_muse_hosts = set(expected)
     for r, _, _ in entries:
         for host in guard.domain_probes(r):
@@ -337,9 +365,11 @@ def render(entries, personal):
 
 
 def build(raw, manifest, personal, baseline):
-    parsed, counts = parse_sources(raw, manifest, personal)
+    excluded = []
+    parsed, counts = parse_sources(raw, manifest, personal, excluded=excluded)
     check_counts(counts, baseline)
     entries, duplicates, removed = compose(parsed, manifest, personal)
+    removed.extend(excluded)
     checks = constraints(entries, personal, parsed)
     direct_report, direct_checks = guard.validate(entries, parsed, manifest, personal)
     checks.extend(direct_checks)

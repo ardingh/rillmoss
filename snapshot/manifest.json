@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-29T07:02:39+00:00",
+  "checked_at": "2026-12-29T08:17:57+00:00",
   "files": {
     "policy/counts.json": "1cdc7b0ecf3145f26d187996de035a42db16739a0cc6fbfdbc3f2e0d4ca5cb51",
-    "policy/personal.json": "484d5fa8c62048f519ed8bb4a0c60cc3278adad65878170dbd64515ee9e378cc",
-    "policy/sources.json": "9da8bece0628c62abfaff7e7e530422231e9a1f0dc26d8da34b8d5d236214c1c",
-    "reports/build.json": "f4e2e9a80ea27c6fcf72adc66b14deb606fc493d8e1be1e04cc1aa470ce6d6c0",
-    "rillmoss.conf": "c061123a1eddea29b1c6c3384fc27d29986ab2af15387e4fe8cb137e67946172",
+    "policy/personal.json": "094e8b335d93a6bc75fc251f8165ce4cc575621a69553526e3166a50bb1ae72a",
+    "policy/sources.json": "19d980b1afa5cd9dcc4036abbbbb608e4e950e993bd2743f7e9be9f9011f20d7",
+    "reports/build.json": "2a1107a3de3db1891a9d601cb47385c95ebaa4abf0cb4a0fb5363f247d27d825",
+    "rillmoss.conf": "1d3311629bd7c81bf1125ae5d53bd7bcca286fe39d42f57f3598760c7878f0f0",
     "snapshot/inputs/counts.json": "1cdc7b0ecf3145f26d187996de035a42db16739a0cc6fbfdbc3f2e0d4ca5cb51",
-    "snapshot/inputs/personal.json": "484d5fa8c62048f519ed8bb4a0c60cc3278adad65878170dbd64515ee9e378cc",
-    "snapshot/inputs/sources.json": "1ce92377605a65e33da0c9215acf16d7a5407e4c6432f20dea4e03aa694508c2",
+    "snapshot/inputs/personal.json": "094e8b335d93a6bc75fc251f8165ce4cc575621a69553526e3166a50bb1ae72a",
+    "snapshot/inputs/sources.json": "1b8e75102e8ff86f432e709a8aa4489a81d1cb9a8db14263f556fa66dd002dde",
     "snapshot/raw/amazon.txt": "83e604479e651e17734e965425969d475732463e3d3c942f22afa159532f27d4",
     "snapshot/raw/apple.txt": "966cb314803464ea516243104ed97aaa695d44da71f46b4c72bf8a14e7c67931",
     "snapshot/raw/baidu.txt": "ac49361bba37ccd12f46dff78885ef07218d9dc9deb254d71d1c0431a7eb921a",
@@ -45,9 +45,9 @@
     "snapshot/raw/youtube.txt": "f764cd91a779982225b3553ece8033c86a6545f4990f5fefd356805de962aee9",
     "snapshot/raw/zhihu.txt": "450c53b3762b1aa2f63631f8d07c7237338c8c691aeb475ed07583cfea9d5e33"
   },
-  "rules_version": "41d22bedcc76a461d318c277bfb16550356096410da250c806dad9d7b02f9b98",
+  "rules_version": "dc74b279472e1bbba64d081f7238188c92168cf3da5141408f6e8a7e586042cf",
   "schema": 1,
-  "snapshot_id": "b1ac5ea270ea4cda9c03657443274f6ba2ce3c9355e3928ad18df86e77892a8e",
+  "snapshot_id": "56262090684d63927928adcd7b897d81cbaa3215c77581a54a1ec68d82b9f184",
   "source_counts": {
     "amazon": 205,
     "apple": 1880,

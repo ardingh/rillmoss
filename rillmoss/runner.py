@@ -10,6 +10,7 @@ import shutil
 import subprocess
 import tempfile
 
+from . import audit
 from .build import build, canonical, parse_sources
 from .fetch import collect, digest, validate_manifest
 from .parse import Invalid
@@ -235,24 +236,34 @@ def update(root):
             candidate = Path(temp) / "bundle"
             report = stage(root, candidate)
             old = read(root / "version.json")["rules_version"]
+            changes = audit.compare(root, candidate)
+            if changes.get("new_conflicts"):
+                message = "New domain routing conflict; review checks/latest.json"
+                record_check(root, dict(status="failed", error=message, route_changes=changes,
+                                        publication_enabled=enabled, bundle_applied=False,
+                                        candidate_rules_version=report["rules_version"]))
+                print(message)
+                return 1
             if enabled:
                 install(root, candidate)
             result = dict(status="passed" if enabled else "passed_publication_paused",
                           candidate_rules_version=report["rules_version"],
                           rules_changed=old != report["rules_version"], publication_enabled=enabled,
-                          base_bundle_applied=enabled,
+                          base_bundle_applied=enabled, route_changes=changes,
                           base_changes_not_imported=report["base_changes_not_imported"])
             if (root / "policy/adblock.json").exists():
                 from . import adblock
                 try:
                     ad_candidate = Path(temp) / "adblock-bundle"
                     ad_report = adblock.stage(root, candidate, ad_candidate)
+                    ad_changes = audit.compare(root, ad_candidate, advertising=True)
                     if enabled:
                         adblock.install(root, ad_candidate)
                     result["adblock"] = dict(status="passed" if enabled else "passed_publication_paused",
                                              rules_version=ad_report["rules_version"],
                                              base_rules_version=ad_report["base_rules_version"],
                                              added_rule_count=ad_report["added_rule_count"],
+                                             route_changes=ad_changes,
                                              bundle_applied=enabled)
                 except Exception as error:
                     message = str(error) if isinstance(error, Invalid) else f"Internal failure ({type(error).__name__})"

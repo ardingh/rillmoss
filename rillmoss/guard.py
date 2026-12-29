@@ -2,6 +2,7 @@
 from collections import defaultdict
 import fnmatch
 import ipaddress
+import re
 
 from .parse import Invalid, Rule, rule
 
@@ -20,6 +21,12 @@ class DomainRoutes:
                 self.suffix[r.value].append(item)
             elif r.kind in {"DOMAIN-KEYWORD", "DOMAIN-WILDCARD"}:
                 self.patterns.append(item)
+        # Most daily comparison probes have no pattern match. Only skip the
+        # loop on a definite miss. Priority still comes from the entry index.
+        expressions = [re.escape(r.value) if r.kind == "DOMAIN-KEYWORD"
+                       else r"\A" + fnmatch.translate(r.value)
+                       for _, (r, _, _) in self.patterns]
+        self.pattern_filter = re.compile("|".join(expressions)) if expressions else None
 
     def match(self, host):
         host = host.lower()
@@ -27,11 +34,12 @@ class DomainRoutes:
         labels = host.split(".")
         for index in range(len(labels)):
             candidates.extend(self.suffix.get(".".join(labels[index:]), ()))
-        for item in self.patterns:
-            r = item[1][0]
-            if ((r.kind == "DOMAIN-KEYWORD" and r.value in host)
-                    or (r.kind == "DOMAIN-WILDCARD" and fnmatch.fnmatchcase(host, r.value))):
-                candidates.append(item)
+        if self.pattern_filter and self.pattern_filter.search(host):
+            for item in self.patterns:
+                r = item[1][0]
+                if ((r.kind == "DOMAIN-KEYWORD" and r.value in host)
+                        or (r.kind == "DOMAIN-WILDCARD" and fnmatch.fnmatchcase(host, r.value))):
+                    candidates.append(item)
         return min(candidates, key=lambda x: x[0])[1] if candidates else None
 
 

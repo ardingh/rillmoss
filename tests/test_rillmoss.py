@@ -186,6 +186,24 @@ class PolicyTests(unittest.TestCase):
         checks = build.constraints(self.entries, self.personal, self.parsed)
         self.assertGreater(len(checks), 45)
 
+    def test_narrowed_rules_keep_explicit_routes_and_raw_counts(self):
+        from rillmoss.guard import DomainRoutes
+        routes = DomainRoutes(self.entries)
+        for host in ("weibo.cn", "weibo.com", "img.weibocdn.com", "java.jd.com", "java.12306.cn"):
+            self.assertEqual(routes.match(host)[1], "DIRECT", host)
+        for host in ("freechinaweibo.com", "freeweibo.com", "weiboleak.com", "whatsonweibo.com",
+                     "java.com", "www.java.com", "blogjava.net", "aka.ms", "1drv.ms"):
+            self.assertEqual(routes.match(host)[1], "Overseas", host)
+        for host in ("check-unlisted.ms", "weibo.example", "java.example"):
+            self.assertIsNone(routes.match(host), host)
+        for sid in ("global", "sina", "china"):
+            source = (self.raw / (sid + ".txt")).read_text()
+            self.assertEqual(self.counts[sid], len(parse.rules(source, policy_column=sid != "sina")))
+        for kind, value in (("DOMAIN-KEYWORD", "weibo"), ("DOMAIN-KEYWORD", "jav"), ("DOMAIN-SUFFIX", "ms")):
+            with self.assertRaisesRegex(Invalid, "Excluded rule reintroduced"):
+                build.constraints([*self.entries, (Rule(kind, value), "DIRECT", "alternate")],
+                                  self.personal, self.parsed)
+
     def test_claude_personal_suffixes_use_residential_route_independently_of_global_rules(self):
         changed = self.parsed.copy()
         personal_suffixes = (Rule("DOMAIN-SUFFIX", "claude.app"), Rule("DOMAIN-SUFFIX", "hcaptcha.com"))
@@ -735,6 +753,10 @@ class BundleTests(unittest.TestCase):
     def test_success_while_paused_does_not_install_candidate(self):
         before = self.fingerprint()
         def checked(root, candidate):
+            for name in ("rillmoss.conf", "reports/build.json", "snapshot/inputs/personal.json",
+                         "snapshot/inputs/sources.json"):
+                (candidate / name).parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(root / name, candidate / name)
             return dict(rules_version="different-version", base_changes_not_imported={})
         with patch("rillmoss.runner.stage", side_effect=checked), patch("rillmoss.runner.install") as installed:
             self.assertEqual(runner.update(self.root), 0)

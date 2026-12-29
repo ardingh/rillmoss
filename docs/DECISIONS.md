@@ -85,3 +85,12 @@ close-if-proxy-chain-missing = true
 2. OpenAI 官方灰度与 SSO 域名归入住宅：新增个人输入 `openai_domain_suffixes`，纳入 `oaistatsig.com`、`workos.com`、`workoscdn.com`、`authkit.app` 归 `OpenAI` 静态住宅组（同步加入 `openai_required_rules`），保持 `Claude` 在前、`OpenAI` 在后的既有优先级及全部原有规则、探针不变。
 3. Muse 同账号体系域名补齐：在 `muse_rules` 与 `build.MUSE_RULES` 增补 `threads.net`、`threads.com`、`messenger.com`、`fb.com`、`fb.me`、`m.me`、`tfbnw.net`（共 22 个后缀）归 `Muse` 静态住宅组；WhatsApp 仍保留原 `Overseas` 规则。
 4. 去广告功能误杀精确豁免：在 `policy/sources.json` 的 `base_order` 前置 `DOMAIN,imasdk.googleapis.com,Overseas` 与 `DOMAIN-SUFFIX,branch.io,Overseas`，借助 `existing routing target` 精确解除 anti-AD 对这两项视频 SDK / 深度链接域名的 `REJECT`，不影响 `googleapis.com` 下其他遥测子域拦截。
+
+## 2026-12-29 分流精度与每日冲突检查（第一期）
+
+- 在 `policy/sources.json` 按来源和完整表达式排除新浪的 `DOMAIN-KEYWORD,weibo`、Global 的 `DOMAIN-KEYWORD,jav`、China 的 `DOMAIN-SUFFIX,ms`。原始快照与条数门槛不变。基础版、直连检查、去广告版统一使用过滤后的规则。其他来源重新引入这三种表达式时停止采用。
+- 保留微博七条明确后缀的直连。四个原先被关键词遮挡的域名 `freechinaweibo.com`、`freeweibo.com`、`weiboleak.com`、`whatsonweibo.com` 按 Global 走 Overseas。在 China 来源前用两条后缀保留 `java.com` 与 `blogjava.net` 原来的 Overseas 出口。同步替换两项冲突依据。
+- 移除 24 条已失效的 `.ms` 直连冲突记录，将这 24 个具体海外目标与上述六项写入 `policy/personal.json` 的 `overseas_targets`。主域与测试子域必须直接命中 Overseas。未分类的 `.ms` 回到 IP、GeoIP 和 FINAL 规则，去广告版可拦截其中的广告目标。
+- `policy/adblock.json` 的 `protected_routes` 保护 `branch.io` 和所有子域，另精确保护 `imasdk.googleapis.com` 与 `antigravity-unleash.goog`。保留其他 Google 子域的广告过滤能力。
+- 每日采用前，比较上一份配置与候选的域名首匹配。已有直连门禁继续执行。新增检查覆盖海外目标被直连抢先、去重掩盖的海外目标、海外后缀下的具体直连子域，以及重点域名与关键词、通配符相交的测试样本。新增冲突保留旧包，原有冲突不自动扩展授权。
+- OpenAI、Claude、Muse、住宅探针、节点绑定、DNS、Apple 通配符和 Google 重写均保持原状。

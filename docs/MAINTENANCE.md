@@ -14,6 +14,10 @@ GitHub Actions 的 `Daily source check and update` 在 `Asia/Taipei` 每日 08:0
 
 `checks/latest.json` 是最近实际检查；`version.json` 是当前成品。规则内容没变时不改配置首行版本或 `rules_built_at`；来源提交、网页内容或成功快照变化可独立记录。日期均采用带时区的 UTC 时间。
 
+每日任务在替换成品前运行 `rillmoss/audit.py`。在 `checks/latest.json` 中查看基础版的 `route_changes` 和去广告版的 `adblock.route_changes`。两者均与各自上次成品比较。`changes` 逐项列出域名样本和前后策略，`totals` 按变化方向汇总。样本包括规则原文中的域名和构造的测试域名，数量不代表真实访问量。`IP/GeoIP/FINAL` 表示还需判断 IP 或设备解析结果。域名规则相同时省略 `checked_hosts`，仍检查基础版去重前的海外意图。
+
+基础版的 `new_conflicts`、`resolved_conflicts` 记录新出现和消失的反向覆盖及模式交叉样本，每项依次为类型、样本、来源或目标、预期规则或策略、首条实际规则。出现新增冲突会停止采用两版。检查新旧原文和候选后，按个人决定更新持久输入并重新验证。既有直连保护或来源检查提前失败时，查看 `error`。单独运行 `verify` 只检查快照可重建性与静态约束，跨版本比较发生在每日 `update` 中。
+
 成功基础候选保留在本地 `.work/check-*/bundle/`，广告候选为相邻的 `adblock-bundle/`；GitHub 工作流保存候选和部分失败证据 Artifact 30 天，便于暂停发布时核对。已采用版本的永久历史由 Git 提交保存，包括对应快照。若需要长期保存尚未采用的候选，下载其完整 Artifact，不能只保存其中某份来源。
 
 月度完整归档由独立 `backup.yml` 处理：每月 15 日固定当时已发布的完整提交，日期标签长期保留，不依赖 Artifact 的 30 天期限。每日来源检查结束后也会检查当月是否需要补做；上游失败仍可归档最后成功版本。归档日期、实际执行时间和规则生成时间分别记录，恢复步骤见[完整备份](BACKUP.md)。此流程随工作流发布到 main 后生效，本地文件存在不代表云端已经启用。

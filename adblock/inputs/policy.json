@@ -1,5 +1,10 @@
 {
-  "reviewed_count": 105430,
+  "protected_routes": [
+    "DOMAIN-SUFFIX,branch.io",
+    "DOMAIN,imasdk.googleapis.com",
+    "DOMAIN,antigravity-unleash.goog"
+  ],
+  "reviewed_count": 107233,
   "routing_priority": "existing_routes_first",
   "schema": 1,
   "sources": [

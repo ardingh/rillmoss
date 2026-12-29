@@ -382,6 +382,12 @@
       "policy": "Overseas"
     },
     {
+      "rule": "DOMAIN-SUFFIX,blogjava.net,Overseas"
+    },
+    {
+      "rule": "DOMAIN-SUFFIX,java.com,Overseas"
+    },
+    {
       "source": "china",
       "policy": "DIRECT"
     },
@@ -400,5 +406,16 @@
     "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Nintendo/Nintendo.list",
     "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Epic/Epic.list",
     "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/Steam/Steam.list"
-  ]
+  ],
+  "excluded_rules": {
+    "sina": [
+      "DOMAIN-KEYWORD,weibo"
+    ],
+    "global": [
+      "DOMAIN-KEYWORD,jav"
+    ],
+    "china": [
+      "DOMAIN-SUFFIX,ms"
+    ]
+  }
 }

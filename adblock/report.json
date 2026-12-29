@@ -1,8 +1,8 @@
 {
-  "added_rule_count": 104375,
-  "base_conf_sha256": "c061123a1eddea29b1c6c3384fc27d29986ab2af15387e4fe8cb137e67946172",
-  "base_rules_version": "41d22bedcc76a461d318c277bfb16550356096410da250c806dad9d7b02f9b98",
-  "checked_existing_hosts": 80872,
+  "added_rule_count": 104379,
+  "base_conf_sha256": "1d3311629bd7c81bf1125ae5d53bd7bcca286fe39d42f57f3598760c7878f0f0",
+  "base_rules_version": "dc74b279472e1bbba64d081f7238188c92168cf3da5141408f6e8a7e586042cf",
+  "checked_existing_hosts": 80868,
   "checks": [
     {
       "actual": "Overseas",
@@ -859,6 +859,426 @@
       "target": "5188.money.10jqka.com.cn"
     },
     {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "1drv.ms",
+      "source": "microsoft",
+      "target": "1drv.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "1drv.ms",
+      "source": "microsoft",
+      "target": "rillmoss-check.1drv.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "aka.ms",
+      "source": "microsoft",
+      "target": "aka.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "aka.ms",
+      "source": "microsoft",
+      "target": "rillmoss-check.aka.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "appcenter.ms",
+      "source": "microsoft",
+      "target": "appcenter.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "appcenter.ms",
+      "source": "microsoft",
+      "target": "rillmoss-check.appcenter.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "aria.ms",
+      "source": "microsoft",
+      "target": "aria.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "aria.ms",
+      "source": "microsoft",
+      "target": "rillmoss-check.aria.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "blogjava.net",
+      "source": "base-inline",
+      "target": "blogjava.net"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "blogjava.net",
+      "source": "base-inline",
+      "target": "rillmoss-check.blogjava.net"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "ch9.ms",
+      "source": "microsoft",
+      "target": "ch9.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "ch9.ms",
+      "source": "microsoft",
+      "target": "rillmoss-check.ch9.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "dictate.ms",
+      "source": "microsoft",
+      "target": "dictate.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "dictate.ms",
+      "source": "microsoft",
+      "target": "rillmoss-check.dictate.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "freechinaweibo.com",
+      "source": "global",
+      "target": "freechinaweibo.com"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "freechinaweibo.com",
+      "source": "global",
+      "target": "rillmoss-check.freechinaweibo.com"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "freeweibo.com",
+      "source": "global",
+      "target": "freeweibo.com"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "freeweibo.com",
+      "source": "global",
+      "target": "rillmoss-check.freeweibo.com"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "gfx.ms",
+      "source": "microsoft",
+      "target": "gfx.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "gfx.ms",
+      "source": "microsoft",
+      "target": "rillmoss-check.gfx.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "google.ms",
+      "source": "google",
+      "target": "google.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "google.ms",
+      "source": "google",
+      "target": "rillmoss-check.google.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "hummingbird.ms",
+      "source": "microsoft",
+      "target": "hummingbird.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "hummingbird.ms",
+      "source": "microsoft",
+      "target": "rillmoss-check.hummingbird.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "java.com",
+      "source": "base-inline",
+      "target": "java.com"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "java.com",
+      "source": "base-inline",
+      "target": "rillmoss-check.java.com"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "jwt.ms",
+      "source": "microsoft",
+      "target": "jwt.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "jwt.ms",
+      "source": "microsoft",
+      "target": "rillmoss-check.jwt.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "mstea.ms",
+      "source": "microsoft",
+      "target": "mstea.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "mstea.ms",
+      "source": "microsoft",
+      "target": "rillmoss-check.mstea.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "nico.ms",
+      "source": "global",
+      "target": "nico.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "nico.ms",
+      "source": "global",
+      "target": "rillmoss-check.nico.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "ntp.nat.ms",
+      "source": "global",
+      "target": "ntp.nat.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "ntp.nat.ms",
+      "source": "global",
+      "target": "rillmoss-check.ntp.nat.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "nyti.ms",
+      "source": "global",
+      "target": "nyti.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "nyti.ms",
+      "source": "global",
+      "target": "rillmoss-check.nyti.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "onestore.ms",
+      "source": "microsoft",
+      "target": "onestore.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "onestore.ms",
+      "source": "microsoft",
+      "target": "rillmoss-check.onestore.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "outlookgroups.ms",
+      "source": "microsoft",
+      "target": "outlookgroups.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "outlookgroups.ms",
+      "source": "microsoft",
+      "target": "rillmoss-check.outlookgroups.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "rsg.ms",
+      "source": "global",
+      "target": "rsg.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "rsg.ms",
+      "source": "global",
+      "target": "rillmoss-check.rsg.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "sfx.ms",
+      "source": "microsoft",
+      "target": "sfx.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "sfx.ms",
+      "source": "microsoft",
+      "target": "rillmoss-check.sfx.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "sm.ms",
+      "source": "global",
+      "target": "sm.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "sm.ms",
+      "source": "global",
+      "target": "rillmoss-check.sm.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "staffhub.ms",
+      "source": "microsoft",
+      "target": "staffhub.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "staffhub.ms",
+      "source": "microsoft",
+      "target": "rillmoss-check.staffhub.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "svc.ms",
+      "source": "microsoft",
+      "target": "svc.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "svc.ms",
+      "source": "microsoft",
+      "target": "rillmoss-check.svc.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "techhub.ms",
+      "source": "microsoft",
+      "target": "techhub.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "techhub.ms",
+      "source": "microsoft",
+      "target": "rillmoss-check.techhub.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "visa.com.ms",
+      "source": "global",
+      "target": "visa.com.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "visa.com.ms",
+      "source": "global",
+      "target": "rillmoss-check.visa.com.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "wbd.ms",
+      "source": "microsoft",
+      "target": "wbd.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "wbd.ms",
+      "source": "microsoft",
+      "target": "rillmoss-check.wbd.ms"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "weiboleak.com",
+      "source": "global",
+      "target": "weiboleak.com"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "weiboleak.com",
+      "source": "global",
+      "target": "rillmoss-check.weiboleak.com"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "whatsonweibo.com",
+      "source": "global",
+      "target": "whatsonweibo.com"
+    },
+    {
+      "actual": "Overseas",
+      "expected": "Overseas",
+      "matched": "whatsonweibo.com",
+      "source": "global",
+      "target": "rillmoss-check.whatsonweibo.com"
+    },
+    {
       "actual": "Muse",
       "expected": "Muse",
       "matched": "muse.ai",
@@ -1092,7 +1512,7 @@
   ],
   "device_acceptance": "pending; static checks only",
   "direct_routing": {
-    "checked_source_domain_probes": 12025,
+    "checked_source_domain_probes": 12022,
     "claude_conflicts": [],
     "conflicts": [
       {
@@ -1209,9 +1629,9 @@
       },
       {
         "actual": "Overseas",
-        "matched": "DOMAIN-KEYWORD,jav,Overseas",
-        "origin": "global",
-        "reason": "保留已发布的海外服务分类；此精确冲突固定登记，后续变化须审阅。",
+        "matched": "DOMAIN-SUFFIX,blogjava.net,Overseas",
+        "origin": "base-inline",
+        "reason": "保留这项已确认的海外出口，使用指定后缀代替 jav 关键词。",
         "rule": "DOMAIN-SUFFIX,blogjava.net,DIRECT",
         "source": "china"
       },
@@ -1257,9 +1677,9 @@
       },
       {
         "actual": "Overseas",
-        "matched": "DOMAIN-KEYWORD,jav,Overseas",
-        "origin": "global",
-        "reason": "保留已发布的海外服务分类；此精确冲突固定登记，后续变化须审阅。",
+        "matched": "DOMAIN-SUFFIX,java.com,Overseas",
+        "origin": "base-inline",
+        "reason": "保留这项已确认的海外出口，使用指定后缀代替 jav 关键词。",
         "rule": "DOMAIN-SUFFIX,java.com,DIRECT",
         "source": "china"
       },
@@ -1813,198 +2233,6 @@
         "origin": "global",
         "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
         "rule": "DOMAIN-SUFFIX,mi.com,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,1drv.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,aka.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,appcenter.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,aria.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,ch9.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,dictate.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,gfx.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,google.ms,Overseas",
-        "origin": "google",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,hummingbird.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,jwt.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,mstea.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,nico.ms,Overseas",
-        "origin": "global",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,ntp.nat.ms,Overseas",
-        "origin": "global",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,nyti.ms,Overseas",
-        "origin": "global",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,onestore.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,outlookgroups.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,rsg.ms,Overseas",
-        "origin": "global",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,sfx.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,sm.ms,Overseas",
-        "origin": "global",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,staffhub.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,svc.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,techhub.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,visa.com.ms,Overseas",
-        "origin": "global",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
-        "source": "protected-subdomain"
-      },
-      {
-        "actual": "Overseas",
-        "matched": "DOMAIN-SUFFIX,wbd.ms,Overseas",
-        "origin": "microsoft",
-        "reason": "保留发布基线已有的境外服务具体目标；不把该直连父域内的新代理子域自动视为同意。",
-        "rule": "DOMAIN-SUFFIX,ms,DIRECT",
         "source": "protected-subdomain"
       },
       {
@@ -6215,11 +6443,6 @@
       "matched": "DOMAIN-SUFFIX,cibntv.net,DIRECT",
       "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,vali-g1.cp31.ott.cibntv.net,REJECT"
-    },
-    {
-      "matched": "DOMAIN-SUFFIX,ms,DIRECT",
-      "reason": "existing direct domain scope",
-      "rule": "DOMAIN-SUFFIX,clarity.ms,REJECT"
     },
     {
       "matched": "DOMAIN-SUFFIX,clarivate.com,DIRECT",
@@ -12513,16 +12736,6 @@
       "target": "ravm.tv"
     },
     {
-      "matched": "DOMAIN-SUFFIX,ms,DIRECT",
-      "reason": "existing direct domain scope",
-      "rule": "DOMAIN-SUFFIX,pages-stats.rbl.ms,REJECT"
-    },
-    {
-      "matched": "DOMAIN-SUFFIX,ms,DIRECT",
-      "reason": "existing direct domain scope",
-      "rule": "DOMAIN-SUFFIX,res.rbl.ms,REJECT"
-    },
-    {
       "matched": "DOMAIN-SUFFIX,realme.com,DIRECT",
       "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,iot-eu-logser.realme.com,REJECT"
@@ -14828,11 +15041,6 @@
       "target": "rillmoss-check.urchin.com"
     },
     {
-      "matched": "DOMAIN-SUFFIX,ms,DIRECT",
-      "reason": "existing direct domain scope",
-      "rule": "DOMAIN-SUFFIX,url.ms,REJECT"
-    },
-    {
       "reason": "existing routing target",
       "rule": "DOMAIN-SUFFIX,cdn.usefathom.com,REJECT",
       "target": "cdn.usefathom.com"
@@ -16708,19 +16916,19 @@
       "rule": "DOMAIN-SUFFIX,mf02.zybang.com,REJECT"
     }
   ],
-  "excluded_rule_count": 2858,
+  "excluded_rule_count": 2854,
   "insertion_after_base_rules": 162,
   "policy_counts": {
     "Claude": 24,
-    "DIRECT": 6218,
+    "DIRECT": 6214,
     "Muse": 22,
     "OpenAI": 29,
-    "Overseas": 36296,
-    "REJECT": 104376,
+    "Overseas": 36297,
+    "REJECT": 104380,
     "V3 Static Residential": 1
   },
-  "rule_count": 146968,
-  "rules_version": "115df05cd68a4fb817f76e9aeb6f01c8e8b6277298a13c1a20b2aeb27fcf8c0e",
+  "rule_count": 146969,
+  "rules_version": "f6a6e3f85c2268630e218bea9634e3c192933b674e168250105ac5e4c37195b6",
   "schema": 1,
   "source_rule_count": 107233
 }
