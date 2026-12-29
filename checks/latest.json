@@ -1,9 +1,9 @@
 {
   "adblock": {
-    "added_rule_count": 102593,
+    "added_rule_count": 104375,
     "base_rules_version": "41d22bedcc76a461d318c277bfb16550356096410da250c806dad9d7b02f9b98",
     "bundle_applied": true,
-    "rules_version": "0d905d0abe3b59c4f4bfa00b2d378a9c7764f994c0dee232c0b2bbcf45720841",
+    "rules_version": "115df05cd68a4fb817f76e9aeb6f01c8e8b6277298a13c1a20b2aeb27fcf8c0e",
     "status": "passed"
   },
   "base_bundle_applied": true,
@@ -106,10 +106,10 @@
     }
   },
   "candidate_rules_version": "41d22bedcc76a461d318c277bfb16550356096410da250c806dad9d7b02f9b98",
-  "checked_at": "2026-12-28T06:08:18+00:00",
+  "checked_at": "2026-12-29T07:03:51+00:00",
   "current_rules_version": "41d22bedcc76a461d318c277bfb16550356096410da250c806dad9d7b02f9b98",
   "publication_enabled": true,
   "rules_changed": false,
-  "run_url": "https://github.com/ardingh/rillmoss/actions/runs/52235791248",
+  "run_url": "https://github.com/ardingh/rillmoss/actions/runs/52468395081",
   "status": "passed"
 }

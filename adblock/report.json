@@ -1,5 +1,5 @@
 {
-  "added_rule_count": 102593,
+  "added_rule_count": 104375,
   "base_conf_sha256": "c061123a1eddea29b1c6c3384fc27d29986ab2af15387e4fe8cb137e67946172",
   "base_rules_version": "41d22bedcc76a461d318c277bfb16550356096410da250c806dad9d7b02f9b98",
   "checked_existing_hosts": 80872,
@@ -3946,12 +3946,22 @@
     {
       "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
       "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,pleasephone.oss-ap-northeast-1.aliyuncs.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
+      "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,ruikeja-mobileoffice.oss-cn-hangzhou.aliyuncs.com,REJECT"
     },
     {
       "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
       "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,weco2.oss-me-east-1.aliyuncs.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
+      "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,xiaozzz.oss-me-east-1.aliyuncs.com,REJECT"
     },
     {
       "matched": "DOMAIN-SUFFIX,aliyuncs.com,DIRECT",
@@ -5533,6 +5543,11 @@
       "matched": "DOMAIN-SUFFIX,bcebos.com,DIRECT",
       "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,cms-image.cdn.bcebos.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,bcebos.com,DIRECT",
+      "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,cocojen.cdn.bcebos.com,REJECT"
     },
     {
       "matched": "DOMAIN-SUFFIX,bcebos.com,DIRECT",
@@ -8723,7 +8738,17 @@
     {
       "matched": "DOMAIN-SUFFIX,jd.com,DIRECT",
       "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,ex.m.jd.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,jd.com,DIRECT",
+      "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,hermes.jd.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,jd.com,DIRECT",
+      "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,im-x.jd.com,REJECT"
     },
     {
       "matched": "DOMAIN-SUFFIX,jd.com,DIRECT",
@@ -8769,6 +8794,11 @@
       "matched": "DOMAIN-SUFFIX,jd.com,DIRECT",
       "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,sgm-w.jd.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,jd.com,DIRECT",
+      "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,sh.jd.com,REJECT"
     },
     {
       "matched": "DOMAIN-SUFFIX,jd.com,DIRECT",
@@ -8819,11 +8849,6 @@
       "matched": "DOMAIN-SUFFIX,jd.com,DIRECT",
       "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,du.jd.com,REJECT"
-    },
-    {
-      "matched": "DOMAIN-SUFFIX,jd.com,DIRECT",
-      "reason": "existing direct domain scope",
-      "rule": "DOMAIN-SUFFIX,im-x.jd.com,REJECT"
     },
     {
       "matched": "DOMAIN-SUFFIX,jd.com,DIRECT",
@@ -9084,6 +9109,11 @@
       "matched": "DOMAIN-SUFFIX,ksapisrv.com,DIRECT",
       "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,log-sdk.ksapisrv.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,ksapisrv.com,DIRECT",
+      "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,ulog-sdk.ksapisrv.com,REJECT"
     },
     {
       "matched": "DOMAIN-SUFFIX,ksapisrv.com,DIRECT",
@@ -10396,12 +10426,22 @@
     {
       "matched": "DOMAIN-SUFFIX,myqcloud.com,DIRECT",
       "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,f3i5-0g49bgn-3h95-1324992141.cos.ap-jakarta.myqcloud.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,myqcloud.com,DIRECT",
+      "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,hll912-1484535448.cos.ap-hongkong.myqcloud.com,REJECT"
     },
     {
       "matched": "DOMAIN-SUFFIX,myqcloud.com,DIRECT",
       "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,j-0-09g-9bh-h-ggf-1324992141.cos.ap-bangkok.myqcloud.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,myqcloud.com,DIRECT",
+      "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,lai-1451610695.cos.ap-guangzhou.myqcloud.com,REJECT"
     },
     {
       "matched": "DOMAIN-SUFFIX,myqcloud.com,DIRECT",
@@ -10441,6 +10481,11 @@
     {
       "matched": "DOMAIN-SUFFIX,myqcloud.com,DIRECT",
       "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,www999999asgasg-1327129302.cos.ap-chengdu.myqcloud.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,myqcloud.com,DIRECT",
+      "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,www999999safagqwhg-1327129302.cos.ap-chengdu.myqcloud.com,REJECT"
     },
     {
@@ -10452,6 +10497,11 @@
       "matched": "DOMAIN-SUFFIX,myqcloud.com,DIRECT",
       "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,xz-1507771301.cos.ap-singapore.myqcloud.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,myqcloud.com,DIRECT",
+      "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,yy-1511015798.cos.ap-guangzhou.myqcloud.com,REJECT"
     },
     {
       "reason": "existing routing target",
@@ -10627,6 +10677,11 @@
       "matched": "DOMAIN-SUFFIX,onlinedown.net,DIRECT",
       "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,fpbcode.onlinedown.net,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,onlinedown.net,DIRECT",
+      "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,forspeed.onlinedown.net,REJECT"
     },
     {
       "matched": "DOMAIN-SUFFIX,onlylady.com,DIRECT",
@@ -11397,6 +11452,11 @@
       "rule": "DOMAIN-SUFFIX,analy.qq.com,REJECT"
     },
     {
+      "matched": "DOMAIN-SUFFIX,map.qq.com,DIRECT",
+      "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,analytics.map.qq.com,REJECT"
+    },
+    {
       "matched": "DOMAIN-SUFFIX,qq.com,DIRECT",
       "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,bugly.qq.com,REJECT"
@@ -11905,6 +11965,11 @@
       "matched": "DOMAIN-SUFFIX,qq.com,DIRECT",
       "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,tools.3g.qq.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,qq.com,DIRECT",
+      "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,union.eff.qq.com,REJECT"
     },
     {
       "matched": "DOMAIN-SUFFIX,qq.com,DIRECT",
@@ -12532,6 +12597,11 @@
       "reason": "existing routing target",
       "rule": "DOMAIN-SUFFIX,rtbasia.com,REJECT",
       "target": "rillmoss-check.rtbasia.com"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,ruanmei.com,DIRECT",
+      "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,down.ruanmei.com,REJECT"
     },
     {
       "matched": "DOMAIN-SUFFIX,ruguoapp.com,DIRECT",
@@ -13805,6 +13875,11 @@
     {
       "matched": "DOMAIN-SUFFIX,tanx.com,DIRECT",
       "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,bdlog.tanx.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,tanx.com,DIRECT",
+      "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,ef-dongfeng.tanx.com,REJECT"
     },
     {
@@ -14855,6 +14930,16 @@
     {
       "matched": "DOMAIN-SUFFIX,volces.com,DIRECT",
       "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,assssqqqs222222233.tos-cn-beijing.volces.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,volces.com,DIRECT",
+      "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,feishu01.tos-cn-beijing.volces.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,volces.com,DIRECT",
+      "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,qqwwaa.tos-cn-hongkong.volces.com,REJECT"
     },
     {
@@ -14935,12 +15020,37 @@
     {
       "matched": "DOMAIN-SUFFIX,weibo.com,DIRECT",
       "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,bootrealtime.uve.weibo.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,weibo.com,DIRECT",
+      "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,datacollection.uve.weibo.com,REJECT"
     },
     {
       "matched": "DOMAIN-SUFFIX,weibo.com,DIRECT",
       "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,preload-click.uve.weibo.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,weibo.com,DIRECT",
+      "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,preload-impression.uve.weibo.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,weibo.com,DIRECT",
+      "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,sdkapp.uve.weibo.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,weibo.com,DIRECT",
+      "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,sdkclick.uve.weibo.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,weibo.com,DIRECT",
+      "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,wbapp.uve.weibo.com,REJECT"
     },
     {
       "matched": "DOMAIN-SUFFIX,weibo.com,DIRECT",
@@ -14951,11 +15061,6 @@
       "matched": "DOMAIN-SUFFIX,weibo.com,DIRECT",
       "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,tui.weibo.com,REJECT"
-    },
-    {
-      "matched": "DOMAIN-SUFFIX,weibo.com,DIRECT",
-      "reason": "existing direct domain scope",
-      "rule": "DOMAIN-SUFFIX,wbapp.uve.weibo.com,REJECT"
     },
     {
       "matched": "DOMAIN-SUFFIX,weibo.com,DIRECT",
@@ -16603,7 +16708,7 @@
       "rule": "DOMAIN-SUFFIX,mf02.zybang.com,REJECT"
     }
   ],
-  "excluded_rule_count": 2837,
+  "excluded_rule_count": 2858,
   "insertion_after_base_rules": 162,
   "policy_counts": {
     "Claude": 24,
@@ -16611,11 +16716,11 @@
     "Muse": 22,
     "OpenAI": 29,
     "Overseas": 36296,
-    "REJECT": 102594,
+    "REJECT": 104376,
     "V3 Static Residential": 1
   },
-  "rule_count": 145186,
-  "rules_version": "0d905d0abe3b59c4f4bfa00b2d378a9c7764f994c0dee232c0b2bbcf45720841",
+  "rule_count": 146968,
+  "rules_version": "115df05cd68a4fb817f76e9aeb6f01c8e8b6277298a13c1a20b2aeb27fcf8c0e",
   "schema": 1,
-  "source_rule_count": 105430
+  "source_rule_count": 107233
 }
