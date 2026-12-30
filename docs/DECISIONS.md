@@ -99,3 +99,8 @@ close-if-proxy-chain-missing = true
 
 - `policy/personal.json` 的 `direct_routing.priority_rules` 加入 `wise.com` 和 `transferwise.com` 两个后缀，覆盖主域与各级子域。仅在 `policy/sources.json` 的 `excluded_rules.global` 排除相同的两条上游规则，保留来源原文、条数校验和每日冲突检查。
 - 两版共用这项直连决定。去广告版沿用直连保护，`gtm.wise.com` 从 REJECT 改为 DIRECT。其他金融服务、第三方依赖及全局 DNS 失败回退设置保持原状。
+
+## 2026-12-30 iFAST 英国银行直连
+
+- 在 `policy/personal.json` 的 `direct_routing.priority_rules` 加入 `DOMAIN-SUFFIX,ifastgb.com`，并在 `policy/sources.json` 的 `excluded_rules.global` 排除这一条上游规则。每日生成的基础版和去广告版均让主域和各级子域直连。
+- iFAST 集团、FSMOne 投资平台及第三方服务沿用各自原有分流。保留全局 DNS 解析失败代理兜底。

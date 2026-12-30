@@ -2096,6 +2096,20 @@
     {
       "actual": "DIRECT",
       "expected": "DIRECT",
+      "matched": "ifastgb.com",
+      "source": "Direct exception",
+      "target": "ifastgb.com"
+    },
+    {
+      "actual": "DIRECT",
+      "expected": "DIRECT",
+      "matched": "ifastgb.com",
+      "source": "Direct exception",
+      "target": "rillmoss-check.ifastgb.com"
+    },
+    {
+      "actual": "DIRECT",
+      "expected": "DIRECT",
       "matched": "115.com",
       "source": "china",
       "target": "115.com"
@@ -3981,7 +3995,7 @@
       }
     ],
     "domestic_target_count": 56,
-    "protected_priority_rules": 61
+    "protected_priority_rules": 62
   },
   "duplicate_count": 4834,
   "duplicates": [
@@ -28158,10 +28172,10 @@
   ],
   "policy_counts": {
     "Claude": 24,
-    "DIRECT": 6216,
+    "DIRECT": 6217,
     "Muse": 22,
     "OpenAI": 29,
-    "Overseas": 36295,
+    "Overseas": 36294,
     "REJECT": 1,
     "V3 Static Residential": 1
   },
@@ -28175,6 +28189,11 @@
       "reason": "reviewed exclusion",
       "rule": "DOMAIN-KEYWORD,weibo",
       "source": "sina"
+    },
+    {
+      "reason": "reviewed exclusion",
+      "rule": "DOMAIN-SUFFIX,ifastgb.com",
+      "source": "global"
     },
     {
       "reason": "reviewed exclusion",
@@ -28198,7 +28217,7 @@
     }
   ],
   "rule_count": 42590,
-  "rules_version": "1eb0b692be486ad6117941d5ce49e5ac154e04bbeb26078f2b99aae602942b01",
+  "rules_version": "9af186f2e0619534c6acdff7793d6784997c4b7d31673d3dc1bfcc0d67951ce9",
   "schema": 1,
   "source_counts": {
     "amazon": 205,

@@ -1,7 +1,7 @@
 {
   "added_rule_count": 104378,
-  "base_conf_sha256": "47fbbc93fc1d4e8daf26ab171af07673fd0ed1f57a61cdfd269996b6c50b8e48",
-  "base_rules_version": "1eb0b692be486ad6117941d5ce49e5ac154e04bbeb26078f2b99aae602942b01",
+  "base_conf_sha256": "3fb26d24a41dd81c888752db473375a9adb1131a0ed8ceb09a896c8bf797fd79",
+  "base_rules_version": "9af186f2e0619534c6acdff7793d6784997c4b7d31673d3dc1bfcc0d67951ce9",
   "checked_existing_hosts": 80868,
   "checks": [
     {
@@ -2613,7 +2613,7 @@
       }
     ],
     "domestic_target_count": 56,
-    "protected_priority_rules": 61
+    "protected_priority_rules": 62
   },
   "excluded": [
     {
@@ -16922,18 +16922,18 @@
     }
   ],
   "excluded_rule_count": 2855,
-  "insertion_after_base_rules": 164,
+  "insertion_after_base_rules": 165,
   "policy_counts": {
     "Claude": 24,
-    "DIRECT": 6216,
+    "DIRECT": 6217,
     "Muse": 22,
     "OpenAI": 29,
-    "Overseas": 36295,
+    "Overseas": 36294,
     "REJECT": 104379,
     "V3 Static Residential": 1
   },
   "rule_count": 146968,
-  "rules_version": "d54af8d51f62e151af9876c69b3fea345c890b22eb5cede0225a7ef5037b859f",
+  "rules_version": "1c690d7d3d4bbf25a60591f534109986cfeedf90e1e2ab0244590f570a84c23a",
   "schema": 1,
   "source_rule_count": 107233
 }

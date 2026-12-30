@@ -56,6 +56,18 @@ class DirectRoutingTests(unittest.TestCase):
         for host in ("podwise.ai", "wiseid.com", "paypal.com"):
             self.assertEqual(routes.match(host)[1], "Overseas")
 
+    def test_ifast_global_bank_direct_is_limited_to_ifastgb(self):
+        routes = guard.DomainRoutes(self.entries)
+        suffix = Rule("DOMAIN-SUFFIX", "ifastgb.com")
+        self.assertIn("DOMAIN-SUFFIX,ifastgb.com", self.manifest["excluded_rules"]["global"])
+        self.assertNotIn(suffix, self.parsed["global"])
+        for host in ("ifastgb.com", "www.ifastgb.com", "static.ifastgb.com", "new.child.ifastgb.com"):
+            with self.subTest(host=host):
+                self.assertEqual(routes.match(host), (suffix, "DIRECT", "Direct exception"))
+        for host in ("ifastcorp.com", "ifastnetwork.com", "ifastgp.com", "fsmone.com"):
+            with self.subTest(host=host):
+                self.assertEqual(routes.match(host)[1], "Overseas")
+
     def test_shared_cdns_and_the_observed_endpoint_remain_narrow(self):
         for host in ("unrelated.akadns.net", "other.edgesuite.net", "other.b.akamaiedge.net",
                      "other.hzshudian.com", "child.h-adashx.ut.hzshudian.com", "config.edge.skype.com",

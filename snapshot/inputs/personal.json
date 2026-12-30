@@ -328,7 +328,8 @@
       "DOMAIN,h-adashx.ut.hzshudian.com",
       "DOMAIN-SUFFIX,apple.com.akadns.net",
       "DOMAIN-SUFFIX,wise.com",
-      "DOMAIN-SUFFIX,transferwise.com"
+      "DOMAIN-SUFFIX,transferwise.com",
+      "DOMAIN-SUFFIX,ifastgb.com"
     ],
     "reviewed_conflicts": [
       {
