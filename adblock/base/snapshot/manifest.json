@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T05:13:07+00:00",
+  "checked_at": "2026-12-30T06:06:27+00:00",
   "files": {
     "policy/counts.json": "1cdc7b0ecf3145f26d187996de035a42db16739a0cc6fbfdbc3f2e0d4ca5cb51",
     "policy/personal.json": "a8d2bb61e1a9fb05089e1838c1e6f6e62882f3f2ab9b75b18b210f5bd9e6b73c",
@@ -15,7 +15,7 @@
     "snapshot/raw/base.txt": "72883ca12e7b68a291e08ff5aa45146252a2f87398bc2171571d71ae34125f5e",
     "snapshot/raw/bilibili.txt": "9b22a7bdf97792346bf480771841b6cd1097ec7ad034b34528c14f3798107854",
     "snapshot/raw/china.txt": "d1db36ac45b3615ee989cc2294e49559cf7d2c7e9826b00d716bc2cb436c09e1",
-    "snapshot/raw/claude-ips.txt": "e45ba87eb312f3c8070aa98b521a45d26e85724401ae6e737897b4d19d87cb95",
+    "snapshot/raw/claude-ips.txt": "437d5c0e80b11d24ba05b130bbfa051dedc1104f207d20bdca051566d3dfd8d8",
     "snapshot/raw/claude-page.txt": "f1e776c7765e2c3532e223443b9d3fe9447755effd411da1bb39f03cbc685beb",
     "snapshot/raw/disney.txt": "65ededc7b608e440f3d918f6e95b19ca52460c8fe368dbd9e840b4bc8669f753",
     "snapshot/raw/douban.txt": "49b368896f4e38f4a31ac911b8e13fee923575884afe0d27a3cb1a0735551742",
@@ -47,7 +47,7 @@
   },
   "rules_version": "9af186f2e0619534c6acdff7793d6784997c4b7d31673d3dc1bfcc0d67951ce9",
   "schema": 1,
-  "snapshot_id": "576b0ee00ec071e621cfaacbf05862da9f26a71ed1afe6ef421a62be61eded25",
+  "snapshot_id": "590c412374974b47064b73998c951b1270747953b3cdb2d76a20b2b9624106e4",
   "source_counts": {
     "amazon": 205,
     "apple": 1880,
@@ -90,7 +90,7 @@
       "acl4ssr/acl4ssr": "a901ebd628df86146e4cea79a458b13c1c824843",
       "blackmatrix7/ios_rule_script": "0b6897dc17e0c513d25449c935a9694818e32f0c",
       "iab0x00/proxyrules": "857a722b54976c350ec766df186c29a5bcb3b84c",
-      "lowertop/shadowrocket": "57ef0b35d008f3560dc288f7766b7c2c3e7a5d2f"
+      "lowertop/shadowrocket": "61082f6bc4691d1e29b6da6eb63e0a8182e274bc"
     },
     "sources": {
       "amazon": {
@@ -113,9 +113,9 @@
       },
       "base": {
         "bytes": 26568,
-        "commit": "57ef0b35d008f3560dc288f7766b7c2c3e7a5d2f",
+        "commit": "61082f6bc4691d1e29b6da6eb63e0a8182e274bc",
         "sha256": "72883ca12e7b68a291e08ff5aa45146252a2f87398bc2171571d71ae34125f5e",
-        "url": "https://raw.githubusercontent.com/lowertop/Shadowrocket/57ef0b35d008f3560dc288f7766b7c2c3e7a5d2f/lazy_group.conf"
+        "url": "https://raw.githubusercontent.com/lowertop/Shadowrocket/61082f6bc4691d1e29b6da6eb63e0a8182e274bc/lazy_group.conf"
       },
       "bilibili": {
         "bytes": 4523,
@@ -130,9 +130,9 @@
         "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/QuantumultX/China/China.list"
       },
       "claude-ips": {
-        "bytes": 795597,
+        "bytes": 795619,
         "commit": null,
-        "sha256": "e45ba87eb312f3c8070aa98b521a45d26e85724401ae6e737897b4d19d87cb95",
+        "sha256": "437d5c0e80b11d24ba05b130bbfa051dedc1104f207d20bdca051566d3dfd8d8",
         "url": "https://platform.claude.com/docs/en/api/ip-addresses"
       },
       "claude-page": {
