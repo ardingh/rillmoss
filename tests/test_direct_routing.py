@@ -43,6 +43,19 @@ class DirectRoutingTests(unittest.TestCase):
             with self.subTest(host=host):
                 self.assertEqual(build.route(self.entries, host=host)[0], "DIRECT")
 
+    def test_wise_direct_overrides_only_the_two_global_suffixes(self):
+        routes = guard.DomainRoutes(self.entries)
+        for domain, endpoint in (("wise.com", "api.wise.com"),
+                                 ("transferwise.com", "api-mtls.transferwise.com")):
+            suffix = Rule("DOMAIN-SUFFIX", domain)
+            self.assertIn(f"DOMAIN-SUFFIX,{domain}", self.manifest["excluded_rules"]["global"])
+            self.assertNotIn(suffix, self.parsed["global"])
+            for host in (domain, endpoint, "new.child." + domain):
+                with self.subTest(host=host):
+                    self.assertEqual(routes.match(host), (suffix, "DIRECT", "Direct exception"))
+        for host in ("podwise.ai", "wiseid.com", "paypal.com"):
+            self.assertEqual(routes.match(host)[1], "Overseas")
+
     def test_shared_cdns_and_the_observed_endpoint_remain_narrow(self):
         for host in ("unrelated.akadns.net", "other.edgesuite.net", "other.b.akamaiedge.net",
                      "other.hzshudian.com", "child.h-adashx.ut.hzshudian.com", "config.edge.skype.com",

@@ -168,7 +168,9 @@
       "DOMAIN-SUFFIX,ms"
     ],
     "global": [
-      "DOMAIN-KEYWORD,jav"
+      "DOMAIN-KEYWORD,jav",
+      "DOMAIN-SUFFIX,wise.com",
+      "DOMAIN-SUFFIX,transferwise.com"
     ],
     "sina": [
       "DOMAIN-KEYWORD,weibo"

@@ -131,6 +131,21 @@ class AdvertisingTests(unittest.TestCase):
         self.assertEqual(build.route(entries, address="160.79.104.8")[0], "Claude")
         self.assertEqual(build.route(entries, address="2607:6bc0::8")[0], "Claude")
 
+    def test_wise_direct_protection_does_not_extend_to_similar_names(self):
+        extra = DATA + (b"DOMAIN-SUFFIX,gtm.wise.com\n"
+                        b"DOMAIN-SUFFIX,future.transferwise.com\n"
+                        b"DOMAIN-SUFFIX,notwise.com\n")
+        changed_policy = dict(policy(), reviewed_count=len(extra.splitlines()))
+        conf, report = adblock.derive(self.root / "adblock/base", extra, changed_policy,
+                                      (self.root / "adblock/raw/anti-ad-license.txt").read_bytes())
+        rules = parse.sections(conf)["Rule"]
+        excluded = {row["rule"] for row in report["excluded"]}
+        for domain, host in (("wise.com", "gtm.wise.com"), ("transferwise.com", "future.transferwise.com")):
+            self.assertIn(f"DOMAIN-SUFFIX,{domain},DIRECT", rules)
+            self.assertIn(f"DOMAIN-SUFFIX,{host},REJECT", excluded)
+            self.assertNotIn(f"DOMAIN-SUFFIX,{host},REJECT", rules)
+        self.assertIn("DOMAIN-SUFFIX,notwise.com,REJECT", rules)
+
     def test_goog_brand_tld_and_antigravity_survive_ad_variant(self):
         extra = DATA + b"DOMAIN-SUFFIX,antigravity-unleash.goog\nDOMAIN-SUFFIX,ads.rillmoss-ad-test.goog\n"
         changed_policy = dict(policy(), reviewed_count=len(extra.splitlines()))

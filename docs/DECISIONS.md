@@ -94,3 +94,8 @@ close-if-proxy-chain-missing = true
 - `policy/adblock.json` 的 `protected_routes` 保护 `branch.io` 和所有子域，另精确保护 `imasdk.googleapis.com` 与 `antigravity-unleash.goog`。保留其他 Google 子域的广告过滤能力。
 - 每日采用前，比较上一份配置与候选的域名首匹配。已有直连门禁继续执行。新增检查覆盖海外目标被直连抢先、去重掩盖的海外目标、海外后缀下的具体直连子域，以及重点域名与关键词、通配符相交的测试样本。新增冲突保留旧包，原有冲突不自动扩展授权。
 - OpenAI、Claude、Muse、住宅探针、节点绑定、DNS、Apple 通配符和 Google 重写均保持原状。
+
+## 2026-12-30 Wise 直连
+
+- `policy/personal.json` 的 `direct_routing.priority_rules` 加入 `wise.com` 和 `transferwise.com` 两个后缀，覆盖主域与各级子域。仅在 `policy/sources.json` 的 `excluded_rules.global` 排除相同的两条上游规则，保留来源原文、条数校验和每日冲突检查。
+- 两版共用这项直连决定。去广告版沿用直连保护，`gtm.wise.com` 从 REJECT 改为 DIRECT。其他金融服务、第三方依赖及全局 DNS 失败回退设置保持原状。

@@ -2068,6 +2068,34 @@
     {
       "actual": "DIRECT",
       "expected": "DIRECT",
+      "matched": "wise.com",
+      "source": "Direct exception",
+      "target": "wise.com"
+    },
+    {
+      "actual": "DIRECT",
+      "expected": "DIRECT",
+      "matched": "wise.com",
+      "source": "Direct exception",
+      "target": "rillmoss-check.wise.com"
+    },
+    {
+      "actual": "DIRECT",
+      "expected": "DIRECT",
+      "matched": "transferwise.com",
+      "source": "Direct exception",
+      "target": "transferwise.com"
+    },
+    {
+      "actual": "DIRECT",
+      "expected": "DIRECT",
+      "matched": "transferwise.com",
+      "source": "Direct exception",
+      "target": "rillmoss-check.transferwise.com"
+    },
+    {
+      "actual": "DIRECT",
+      "expected": "DIRECT",
       "matched": "115.com",
       "source": "china",
       "target": "115.com"
@@ -3953,7 +3981,7 @@
       }
     ],
     "domestic_target_count": 56,
-    "protected_priority_rules": 59
+    "protected_priority_rules": 61
   },
   "duplicate_count": 4834,
   "duplicates": [
@@ -28130,10 +28158,10 @@
   ],
   "policy_counts": {
     "Claude": 24,
-    "DIRECT": 6214,
+    "DIRECT": 6216,
     "Muse": 22,
     "OpenAI": 29,
-    "Overseas": 36297,
+    "Overseas": 36295,
     "REJECT": 1,
     "V3 Static Residential": 1
   },
@@ -28150,6 +28178,16 @@
     },
     {
       "reason": "reviewed exclusion",
+      "rule": "DOMAIN-SUFFIX,transferwise.com",
+      "source": "global"
+    },
+    {
+      "reason": "reviewed exclusion",
+      "rule": "DOMAIN-SUFFIX,wise.com",
+      "source": "global"
+    },
+    {
+      "reason": "reviewed exclusion",
       "rule": "DOMAIN-KEYWORD,jav",
       "source": "global"
     },
@@ -28160,7 +28198,7 @@
     }
   ],
   "rule_count": 42590,
-  "rules_version": "dc74b279472e1bbba64d081f7238188c92168cf3da5141408f6e8a7e586042cf",
+  "rules_version": "1eb0b692be486ad6117941d5ce49e5ac154e04bbeb26078f2b99aae602942b01",
   "schema": 1,
   "source_counts": {
     "amazon": 205,

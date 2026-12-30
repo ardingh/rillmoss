@@ -412,7 +412,9 @@
       "DOMAIN-KEYWORD,weibo"
     ],
     "global": [
-      "DOMAIN-KEYWORD,jav"
+      "DOMAIN-KEYWORD,jav",
+      "DOMAIN-SUFFIX,wise.com",
+      "DOMAIN-SUFFIX,transferwise.com"
     ],
     "china": [
       "DOMAIN-SUFFIX,ms"

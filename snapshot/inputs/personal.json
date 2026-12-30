@@ -326,7 +326,9 @@
       "DOMAIN-SUFFIX,hiwifi.com",
       "DOMAIN-SUFFIX,ts.net",
       "DOMAIN,h-adashx.ut.hzshudian.com",
-      "DOMAIN-SUFFIX,apple.com.akadns.net"
+      "DOMAIN-SUFFIX,apple.com.akadns.net",
+      "DOMAIN-SUFFIX,wise.com",
+      "DOMAIN-SUFFIX,transferwise.com"
     ],
     "reviewed_conflicts": [
       {

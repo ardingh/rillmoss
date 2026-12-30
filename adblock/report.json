@@ -1,7 +1,7 @@
 {
-  "added_rule_count": 104379,
-  "base_conf_sha256": "1d3311629bd7c81bf1125ae5d53bd7bcca286fe39d42f57f3598760c7878f0f0",
-  "base_rules_version": "dc74b279472e1bbba64d081f7238188c92168cf3da5141408f6e8a7e586042cf",
+  "added_rule_count": 104378,
+  "base_conf_sha256": "47fbbc93fc1d4e8daf26ab171af07673fd0ed1f57a61cdfd269996b6c50b8e48",
+  "base_rules_version": "1eb0b692be486ad6117941d5ce49e5ac154e04bbeb26078f2b99aae602942b01",
   "checked_existing_hosts": 80868,
   "checks": [
     {
@@ -2613,7 +2613,7 @@
       }
     ],
     "domestic_target_count": 56,
-    "protected_priority_rules": 59
+    "protected_priority_rules": 61
   },
   "excluded": [
     {
@@ -15351,6 +15351,11 @@
       "rule": "DOMAIN-SUFFIX,2.win7china.com,REJECT"
     },
     {
+      "matched": "DOMAIN-SUFFIX,wise.com,DIRECT",
+      "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,gtm.wise.com,REJECT"
+    },
+    {
       "matched": "DOMAIN-SUFFIX,woozooo.com,DIRECT",
       "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,analytics.woozooo.com,REJECT"
@@ -16916,19 +16921,19 @@
       "rule": "DOMAIN-SUFFIX,mf02.zybang.com,REJECT"
     }
   ],
-  "excluded_rule_count": 2854,
-  "insertion_after_base_rules": 162,
+  "excluded_rule_count": 2855,
+  "insertion_after_base_rules": 164,
   "policy_counts": {
     "Claude": 24,
-    "DIRECT": 6214,
+    "DIRECT": 6216,
     "Muse": 22,
     "OpenAI": 29,
-    "Overseas": 36297,
-    "REJECT": 104380,
+    "Overseas": 36295,
+    "REJECT": 104379,
     "V3 Static Residential": 1
   },
-  "rule_count": 146969,
-  "rules_version": "f6a6e3f85c2268630e218bea9634e3c192933b674e168250105ac5e4c37195b6",
+  "rule_count": 146968,
+  "rules_version": "d54af8d51f62e151af9876c69b3fea345c890b22eb5cede0225a7ef5037b859f",
   "schema": 1,
   "source_rule_count": 107233
 }
