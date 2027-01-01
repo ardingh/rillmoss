@@ -1,5 +1,5 @@
 {
-  "added_rule_count": 104378,
+  "added_rule_count": 105798,
   "base_conf_sha256": "3fb26d24a41dd81c888752db473375a9adb1131a0ed8ceb09a896c8bf797fd79",
   "base_rules_version": "9af186f2e0619534c6acdff7793d6784997c4b7d31673d3dc1bfcc0d67951ce9",
   "checked_existing_hosts": 80868,
@@ -4394,11 +4394,6 @@
     },
     {
       "reason": "existing routing target",
-      "rule": "DOMAIN-SUFFIX,appsflyersdk.com,REJECT",
-      "target": "9oju31.launches.appsflyersdk.com"
-    },
-    {
-      "reason": "existing routing target",
       "rule": "DOMAIN-SUFFIX,area51.to,REJECT",
       "target": "area51.to"
     },
@@ -7608,11 +7603,6 @@
       "reason": "existing routing target",
       "rule": "DOMAIN-SUFFIX,getiton.com,REJECT",
       "target": "getiton.com"
-    },
-    {
-      "reason": "existing routing target",
-      "rule": "DOMAIN-SUFFIX,getsentry.com,REJECT",
-      "target": "getsentry.com"
     },
     {
       "reason": "existing routing target",
@@ -12923,11 +12913,6 @@
     },
     {
       "reason": "existing routing target",
-      "rule": "DOMAIN-SUFFIX,sentry-cdn.com,REJECT",
-      "target": "rillmoss-check.sentry-cdn.com"
-    },
-    {
-      "reason": "existing routing target",
       "rule": "DOMAIN-SUFFIX,sentry.io,REJECT",
       "target": "disney.my.sentry.io"
     },
@@ -15138,11 +15123,6 @@
     {
       "matched": "DOMAIN-SUFFIX,volces.com,DIRECT",
       "reason": "existing direct domain scope",
-      "rule": "DOMAIN-SUFFIX,assssqqqs222222233.tos-cn-beijing.volces.com,REJECT"
-    },
-    {
-      "matched": "DOMAIN-SUFFIX,volces.com,DIRECT",
-      "reason": "existing direct domain scope",
       "rule": "DOMAIN-SUFFIX,feishu01.tos-cn-beijing.volces.com,REJECT"
     },
     {
@@ -16886,6 +16866,11 @@
       "rule": "DOMAIN-SUFFIX,log.zongheng.com,REJECT"
     },
     {
+      "matched": "DOMAIN-SUFFIX,zongheng.com,DIRECT",
+      "reason": "existing direct domain scope",
+      "rule": "DOMAIN-SUFFIX,static.zongheng.com,REJECT"
+    },
+    {
       "reason": "existing routing target",
       "rule": "DOMAIN-SUFFIX,zononi.com,REJECT",
       "target": "rillmoss-check.zononi.com"
@@ -16921,7 +16906,7 @@
       "rule": "DOMAIN-SUFFIX,mf02.zybang.com,REJECT"
     }
   ],
-  "excluded_rule_count": 2855,
+  "excluded_rule_count": 2852,
   "insertion_after_base_rules": 165,
   "policy_counts": {
     "Claude": 24,
@@ -16929,11 +16914,11 @@
     "Muse": 22,
     "OpenAI": 29,
     "Overseas": 36294,
-    "REJECT": 104379,
+    "REJECT": 105799,
     "V3 Static Residential": 1
   },
-  "rule_count": 146968,
-  "rules_version": "1c690d7d3d4bbf25a60591f534109986cfeedf90e1e2ab0244590f570a84c23a",
+  "rule_count": 148388,
+  "rules_version": "08a0c5f1e9c29cbd7aafe5f0c07aa44b8024fb8434bdb3534af3156704e76c83",
   "schema": 1,
-  "source_rule_count": 107233
+  "source_rule_count": 108650
 }
