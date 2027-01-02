@@ -1,5 +1,5 @@
 {
-  "added_rule_count": 105798,
+  "added_rule_count": 106100,
   "base_conf_sha256": "3fb26d24a41dd81c888752db473375a9adb1131a0ed8ceb09a896c8bf797fd79",
   "base_rules_version": "9af186f2e0619534c6acdff7793d6784997c4b7d31673d3dc1bfcc0d67951ce9",
   "checked_existing_hosts": 80868,
@@ -4275,6 +4275,12 @@
       "matched": "DOMAIN-SUFFIX,anthropic.com,Claude",
       "origin": "claude-page",
       "reason": "existing protected domain scope",
+      "rule": "DOMAIN-SUFFIX,s-cdn.anthropic.com,REJECT"
+    },
+    {
+      "matched": "DOMAIN-SUFFIX,anthropic.com,Claude",
+      "origin": "claude-page",
+      "reason": "existing protected domain scope",
       "rule": "DOMAIN-SUFFIX,statsig.anthropic.com,REJECT"
     },
     {
@@ -7105,29 +7111,9 @@
       "rule": "DOMAIN-SUFFIX,page.acm.dzwww.com,REJECT"
     },
     {
-      "matched": "DOMAIN-SUFFIX,easou.com,DIRECT",
-      "reason": "existing direct domain scope",
-      "rule": "DOMAIN-SUFFIX,adm.easou.com,REJECT"
-    },
-    {
-      "matched": "DOMAIN-SUFFIX,easou.com,DIRECT",
-      "reason": "existing direct domain scope",
-      "rule": "DOMAIN-SUFFIX,adm.ps.easou.com,REJECT"
-    },
-    {
-      "matched": "DOMAIN-SUFFIX,easou.com,DIRECT",
-      "reason": "existing direct domain scope",
-      "rule": "DOMAIN-SUFFIX,assets.ps.easou.com,REJECT"
-    },
-    {
-      "matched": "DOMAIN-SUFFIX,easou.com,DIRECT",
-      "reason": "existing direct domain scope",
-      "rule": "DOMAIN-SUFFIX,tjlog.easou.com,REJECT"
-    },
-    {
-      "matched": "DOMAIN-SUFFIX,easou.com,DIRECT",
-      "reason": "existing direct domain scope",
-      "rule": "DOMAIN-SUFFIX,tjlog.ps.easou.com,REJECT"
+      "reason": "existing routing target",
+      "rule": "DOMAIN-SUFFIX,easou.com,REJECT",
+      "target": "easou.com"
     },
     {
       "matched": "DOMAIN-SUFFIX,eastday.com,DIRECT",
@@ -16866,11 +16852,6 @@
       "rule": "DOMAIN-SUFFIX,log.zongheng.com,REJECT"
     },
     {
-      "matched": "DOMAIN-SUFFIX,zongheng.com,DIRECT",
-      "reason": "existing direct domain scope",
-      "rule": "DOMAIN-SUFFIX,static.zongheng.com,REJECT"
-    },
-    {
       "reason": "existing routing target",
       "rule": "DOMAIN-SUFFIX,zononi.com,REJECT",
       "target": "rillmoss-check.zononi.com"
@@ -16906,7 +16887,7 @@
       "rule": "DOMAIN-SUFFIX,mf02.zybang.com,REJECT"
     }
   ],
-  "excluded_rule_count": 2852,
+  "excluded_rule_count": 2848,
   "insertion_after_base_rules": 165,
   "policy_counts": {
     "Claude": 24,
@@ -16914,11 +16895,11 @@
     "Muse": 22,
     "OpenAI": 29,
     "Overseas": 36294,
-    "REJECT": 105799,
+    "REJECT": 106101,
     "V3 Static Residential": 1
   },
-  "rule_count": 148388,
-  "rules_version": "08a0c5f1e9c29cbd7aafe5f0c07aa44b8024fb8434bdb3534af3156704e76c83",
+  "rule_count": 148690,
+  "rules_version": "4fe45be9bad633955ece103426115a5009e8440428764cbc06516d4abe02290a",
   "schema": 1,
-  "source_rule_count": 108650
+  "source_rule_count": 108948
 }
